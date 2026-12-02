@@ -1,4 +1,4 @@
-// Base de données - formations du Campus du numérique public et d'autres sources publiques.
+﻿// Base de données - formations du Campus du numérique public et d'autres sources publiques.
 // Campus : export CSV du catalogue https://www.campus.numerique.gouv.fr/catalogue/ (généré le 2026-10-30).
 // Autres sources (FUN-MOOC, Bpifrance Université, ministère, Pix) : collecter_externes.py.
 // Les durées, organismes, publics et liens viennent des sources ; l'étape, le bloc, le domaine
@@ -26,7 +26,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L’intelligence artificielle transforme nos métiers, mais ses concepts et ses enjeux restent souvent complexes à appréhender. Cette formation interactive vous donne des clés concrètes pour décrypter les mécanismes de l’IA, maîtriser la donnée et anticiper les…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -48,7 +48,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L’intelligence artificielle ou l’IA, vous en entendez parler à la radio, à la télévision, et Internet propose des centaines de vidéos et d’articles sur cette thématique. Avec autant de sources d’information, pas facile de s’approprier le sujet.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -70,7 +70,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Introduction à l'IA est une série de cours en ligne gratuits créés par MinnaLearn et l'Université d'Helsinki en coopération avec la Commission Européenne, le gouvernement finlandais et Sorbonne Université.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -92,7 +92,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Plongez au cœur de la transformation numérique avec cette formation gratuite, conçue par l'UNESCO, les experts de l'Université d'Oxford et en collaboration avec SPARK-AI Alliance dont le campus du numérique public est membre.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -114,7 +114,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L’Académie du numérique de la Défense en collaboration avec la DINUM vous invite à prendre le pouls de la transformation numérique au sein de la fonction publique.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -137,7 +137,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à approfondir vos connaissances sur l'utilisation des données. Cette page est faite pour vous ! L'équipe de data.gouv.fr vous propose un guide d'introduction à l'open data qui a vocation à vous accompagner dans vos travaux d'exploitation de…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -159,7 +159,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à comprendre le concept et les avantages des données ouvertes? Ce cours est pour vous ! Ces modules d'apprentissage en ligne vous présenteront le concept de données ouvertes, ses nombreux avantages et comment débloquer sa valeur à l'ère numérique",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -181,7 +181,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Un kit pédagogique pour sensibiliser les agents publics à la donnée et à l'intelligence artificielle. DATAcculturation vise à sensibiliser les agents, de toutes fonctions publiques, catégories et métiers confondus, à la donnée et à l’open data à travers des…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -203,7 +203,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Ce cours permet d’acquérir de solides connaissances sur l’interopérabilité , notamment la raison de sa nécessité , l’environnement à haut niveau dans lequel elle s’inscrit.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -225,7 +225,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Découvrez pourquoi les données publiques peuvent éclairer les décisions publiques et comment le partage et l'exploitation de ces données peuvent simplifier les démarches et optimiser l’expérience usager des citoyens à travers cette formation !",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -248,7 +248,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Plongez dans l'univers des IA génératives grâce à ce module en ligne, conçu par le Campus du numérique public et l'Inria Academy. Que vous soyez novice ou déjà curieux, cette formation vous permettra de découvrir les bases essentielles pour comprendre et…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -270,7 +270,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Une série de webinaires, où des agents publics viennent témoigner en direct de l'utilisation de l’IA dans leur quotidien professionnel.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -292,7 +292,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Une communauté d'apprentissage dédiée aux partages entre agents publics en vue d'accompagner la montée en compétences en IAg",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -469,7 +469,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Découvrez dans ce module les éléments nécessaires pour une bonne prise en main de la charte de l'Etat. Ce module est composé de plusieurs séquences vidéos ainsi qu'un quizz. Vous pouvez la suivre en totale autonomie, à votre rythme, selon vos disponibilités.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -559,7 +559,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L'objet de cette formation est de vous donner des clés pour animer une équipe ou un collectif en s'appuyant sur des méthodes développant l'implication, l’innovation et la résolution de problèmes par le collectif.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -582,7 +582,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Devenez expert de Legifrance et boostez vos recherches juridiques ! Cette formation vous permettra de maîtriser toutes les fonctionnalités de Legifrance pour une recherche juridique rapide, précise et efficace.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -605,7 +605,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette formation vous explique les différents supports et services que vous pouvez mobiliser pour renforcer votre utilisation et votre production de logiciels libres.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -627,7 +627,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Prêts pour le déclic ? Relevez le défi de l'accessibilité numérique ! 🎮 Après leur succès en vidéo, Madame Accessibilité numérique et Monsieur Agent public débarquent dans votre catalogue!",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -649,7 +649,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "✨ Il était une fois… l’Inclusion et l’Accessibilité Numérique Une mini-série de 7 épisodes d'environ 2 minutes pour changer votre regard sur le numérique : 🔎 Comprendre pourquoi l’inclusion et l’accessibilité ne sont pas optionnelles 👥 Découvrir les enjeux…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -671,7 +671,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Tout ce que vous avez toujours voulu savoir sur Webinaire et Webconférence de l'État ! Le parcours de formation « Maîtriser les outils de visioconférence de la Suite numérique : Wébinaire et Webconférence » est composé de deux modules : - Un module…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -693,7 +693,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à approfondir vos connaissances sur Démarches-Simplifiées afin de mieux le maîtriser ? Cette page ressources est faite pour vous !",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -715,7 +715,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette formation vous explique pourquoi et comment bien prendre en compte les personnes en situation de handicap.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -737,7 +737,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous trouverez dans cette formation tout ce que vous avez toujours voulu savoir sur les produits collaboratifs interministériels. Le parcours de formation est structuré en deux parties distinctes :1.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -759,7 +759,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous souhaitez renforcer votre maîtrise des outils numériques de l’État utilisés dans votre activité professionnelle ? Cette page met à votre disposition une sélection de ressources en ligne dédiées aux outils numériques souverains, notamment ceux de la Suite…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -782,7 +782,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "🚀 La MalletteCyber : ton alliée pour l’inclusion numérique ! ✨ Gratuit & clé en main, la MalletteCyber est un outil pédagogique conçu pour aider les médiateurs numériques à protéger et accompagner les publics éloignés du numérique. 💡 Pourquoi c’est top ?",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -804,7 +804,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La transformation numérique améliore l’efficience de l’Etat et le développement des services publics. Mais si le niveau de sécurité des services publics en ligne est insuffisant, cela peut conduire à une indisponibilité de ces services, des fuites…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -826,7 +826,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette formation vous permettra d'approfondir vos connaissances sur le Cloud et plus spécifiquement sur la stratégie Cloud au centre.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -848,7 +848,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "FranceConnect s’adresse aux particuliers. C’est un dispositif qui permet aux internautes de s’identifier sur un service en ligne par l’intermédiaire d’un compte existant.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -870,7 +870,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette e-sensibilisation vous propose d’aborder simplement les principales cyberattaques qui ciblent aujourd’hui les collectivités ainsi que les administrations et comment s'en prémunir.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -892,7 +892,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Dans le MOOC Sécurité Numérique de l'ANSSI trouverez l’ensemble des informations pour vous initier à la cybersécurité, approfondir vos connaissances, et ainsi agir efficacement sur la protection de vos outils numériques.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -914,7 +914,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L'informatique, Internet et les services numériques envahissent les moindres actions de notre vie, avec de nombreuses promesses pour améliorer notre vie quotidienne, notre santé ou accéder à la connaissance.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -936,7 +936,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Afin de développer l’usage du Cloud au sein de l’administration, l’État a défini une doctrine répondant aux enjeux de transformation numérique, dans le respect des impératifs de souveraineté numérique et de protection des données.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1069,7 +1069,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Une formation courte de 30 minutes proposée par l’Institut du Numérique Responsable (INR) se sensibiliser impacts environnementaux du numérique.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1091,7 +1091,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Venez découvrir comment réduire l’impact environnemental des projets et produits numériques. De la conception au décommissionnement, activez les bons leviers en 10 étapes clés.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1113,7 +1113,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L’ADEME et ARCEP estiment que 2,5% de la pollution en France est liée au numérique. Comparativement, l’automobile est à l’origine de 15% des émissions de CO2.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1135,7 +1135,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Bienvenue dans ce premier module sur le Numérique Responsable. Vous n'avez besoin d'aucun pré-requis ni d'être spécialiste numérique pour pouvoir agir sur l'empreinte environnementale du numérique.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1157,7 +1157,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "À l’heure ou transition écologique rime souvent avec transition numérique, qu’en est-il réellement des impacts environnementaux du numérique ? Le numérique est-il la solution ? Où en sommes-nous en ce qui concerne le numérique ?",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1246,7 +1246,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "✨ Il était une fois… le Design et la Recherche Utilisateur LANCEMENT DE LA SÉRIE LE JEUDI 6 NOVEMBRE 2025 Une mini-série de 7 épisodes pour découvrir autrement le rôle du design dans le numérique : 🎨 Comprendre pourquoi design & recherche utilisateur ne sont…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1268,7 +1268,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Au cours de cet atelier, vous découvrirez concrètement comment prendre en compte les usagers en situation de handicap dans toutes les facettes du design d’un service numérique : recherche utilisateur, design UX (expérience utilisateur), design UI (interface…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1290,7 +1290,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Découvrez pourquoi et comment rendre les services publiques numériques plus simples, accessibles et agréables pour tous et concevez des démarches en ligne centrées sur les utilisateurs.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1312,7 +1312,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette formation se penche sur les impacts de la numérisation des services publics sur la relation usager et sur les bonnes pratiques à adopter pour mettre en œuvre des démarches en ligne tout en prenant bien en compte le point de vue de l'usager.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1334,7 +1334,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Une expérience utilisateur intuitive est essentielle pour les services publics numériques. Cette formation vous aidera à intégrer les principes de l'ergonomie pour simplifier les parcours utilisateurs.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1357,7 +1357,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La collection de livrets Innovation publique accompagne les agents dans la construction agile de services numériques et de leviers d’action publique innovants.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1379,7 +1379,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La collection de livrets Innovation publique accompagne les agents dans la conception agile de services numériques et de solutions publiques innovantes.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1401,7 +1401,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La collection de livrets Innovation publique accompagne les agents dans la conception agile de services numériques et de solutions publiques innovantes.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1423,7 +1423,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La collection de livrets Innovation publique accompagne les agents dans la conception agile de services numériques et de solutions publiques innovantes.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1445,7 +1445,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La collection de livrets Innovation publique accompagne les agents dans la conception agile de services numériques et de solutions publiques innovantes.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1467,7 +1467,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La collection de livrets Innovation publique accompagne les agents dans la conception agile de services numériques et de solutions publiques innovantes.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1489,7 +1489,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Dans ce podcast, pas de jargon inutile : nous donnons la parole à celles et ceux qui font vivre le numérique public au quotidien. Projets innovants, récits sans filtres, erreurs assumées et bifurcations courageuses : découvrez les coulisses d’une…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1511,7 +1511,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Une formation pour mieux comprendre le mode produit, l'approche par l'impact et le fonctionnement de beta.gouv.fr.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1533,7 +1533,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Savez-vous que la majorité des services numériques que nous utilisons ont été conçu en mode produit ? C'est le cas de Doctolib, de Deezer notamment. Ils mettent l'expérience des utilisateurs au centre de la conception du produit.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1555,7 +1555,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Comment intégrer la sécurité (ou SSI) dans vos projets numériques ? C'est tout l'enjeu de cette formation !",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1578,7 +1578,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L’Académie du numérique de la Défense vous invite à découvrir les nouvelles technologies numériques (cloud, big data, intelligence artificielle...) et leurs impacts sur les métiers et les organisations.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1600,7 +1600,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Le numérique a une place grandissante dans notre société. Du point de vue des administrations, le numérique constitue un levier de simplification, de perfectionnement et d’efficacité des politiques publiques.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1735,7 +1735,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous êtes agent public et vous souhaitez participer ou animer un atelier de pratique du prompting ? Conçu par le Campus du Numérique public et l'INRIA, cet atelier est fait pour vous !",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1757,7 +1757,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Les usagers se perdent ou abandonnent… souvent à cause d’un texte mal compris. Cette formation vous donne des réflexes concrets pour rédiger des textes clairs, conçus pour simplifier l’expérience de votre audience.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1824,7 +1824,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "🚀Initiez-vous au no-code et créez vos propres outils sans écrire une ligne de code ! Grâce à cette formation gratuite, apprenez à concevoir des sites, applis et automatisations pour booster votre efficacité.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -1846,7 +1846,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Dans ce cours, vous apprendrez à bien programmer en Python. On vous mènera des premiers pas dans le langage à l'étude des concepts les plus évolués, au travers de nombreuses vidéos courtes, de notebooks et d'exercices auto-évalués.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2068,7 +2068,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Le co-développement est une approche collaborative de développement de compétences professionnelles reposant sur l’échange et le partage d’expériences entre pairs.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2113,7 +2113,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Ce programme inédit, destiné aux agents publics impliqués dans la conception ou la gestion de services numériques, explore comment améliorer l’accessibilité et l’inclusivité des services numériques à travers un serious game collaboratif et pédagogique.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2135,7 +2135,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cet atelier de formation vous permettra d’appréhender précisément ce que recouvre l'accessibilité numérique et de répondre aux problèmes concrets rencontrés : tests, formations, marchés, argumentaires, relations prestataires...",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2157,7 +2157,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Créer des documents PDF accessibles aux personnes handicapées, avec les logiciels bureautiques courants ou à l’aide de vos propres systèmes de génération de PDF",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2179,7 +2179,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L’accessibilité numérique est une obligation légale en France et tous les services publics sont soumis à obligation. Elle rend possible l’accès à l’information et aux fonctionnalités numériques pour toutes et tous, quelle que soit la nature du handicap des…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2201,7 +2201,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Au cours de cet atelier, vous allez réaliser certains des contrôles essentiels de l'audit RGAA (référentiel général d’amélioration de l’accessibilité).",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2224,7 +2224,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Face à l’urgence climatique et l’empreinte environnementale conséquente du numérique, et l’impératif de repenser le numérique pour qu’il soit porteur de valeurs plus inclusives et éthiques pour les femmes et les hommes de notre société, l’INR et ses…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2246,7 +2246,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Ce cours vous permettra d’avoir un aperçu des enjeux et des moyens disponibles pour rendre le numérique plus écologique. Suivre ce cours vous permettra de vous outiller pour être acteur d’un numérique plus écologique.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2291,7 +2291,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Face à la variété des méthodes de recherche utilisateur, comment choisir les bonnes ? Cette formation offre un panorama des diverses méthodes de recherche utilisateur et aide les participants à choisir en fonction de leurs objectifs spécifiques.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2313,7 +2313,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Ce parcours permet de s’acculturer à un environnement faisant appel de plus en plus au numérique dans les pratiques professionnelles.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2335,7 +2335,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette session est consacrée aux tests usagers, une des méthodes de recherche évaluative. Nous explorerons à travers des exercices pratiques la préparation des tests, les postures à adopter pour leur animation et les bonnes pratiques d’analyse suite aux…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2357,7 +2357,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Comment éviter les écueils classiques des projets numériques et garantir des services qui facilitent la vie des utilisateurs ? Cette formation aborde les principes fondamentaux de la conception de services numériques de qualité et l’articulation des…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2379,7 +2379,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Connaître les principes du design centré utilisateur (UX) et les moyens de leur mise en œuvre.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2402,7 +2402,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Votre service est lancé, les actions de diffusion sont en place… mais difficile de savoir lesquelles ont vraiment de l’impact ? Le déploiement d’un service numérique repose aussi sur la capacité à piloter l’impact et à ajuster sa stratégie en continu grâce à…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2424,7 +2424,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Votre service est utile… mais sa diffusion ressemble parfois à un message lancé dans le vide ? Dans le numérique public, le déploiement repose encore souvent sur l’intuition plutôt que sur une véritable stratégie fondée sur les usages.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2446,7 +2446,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Les services publics numériques qui cartonnent ont rarement grandi seuls. Derrière leur adoption massive se cache souvent un réseau d’acteurs déjà en relation avec leurs publics.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2468,7 +2468,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous avez développé un service numérique utile… mais les usagers ne sont pas au rendez-vous ? Cet atelier vous propose un panorama clair et concret des méthodes pour réussir le déploiement d’un service public numérique : adoption des services, parcours…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2490,7 +2490,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Le Campus du numérique public de la Direction interministérielle du numérique lance la première édition de sa formation « Construire et communiquer sa vision produit » !",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2512,7 +2512,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous êtes un agent public et vous souhaitez découvrir la méthode Beta.gouv ? Vous êtes agent public et vous avez identifié un problème à résoudre au sein de vos services ? La formation Alpha est faite pour vous !",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2534,7 +2534,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous êtes un agent public et vous souhaitez découvrir la méthode Beta.gouv ? Vous êtes agent public et vous avez identifié un problème à résoudre au sein de vos services ? La formation Alpha est faite pour vous !",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2647,7 +2647,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Pourquoi et comment employer un langage simple et clair pour nos services publics, en explorant les subtilités du fonctionnement de notre cerveau.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2715,7 +2715,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à approfondir vos connaissances sur le traitement et l'analyse de données. Cette page est faite pour vous ! L'équipe de data.gouv.fr vous propose un guide qui a vocation à vous accompagner dans vos travaux d'exploitation de données ouvertes.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2737,7 +2737,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à approfondir vos connaissances et compétences en matière de datascience et de traitement statistique. sur l'utilisation des données. Les ressources et formations proposées par le SSP Cloud sont faites pour vous !",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2759,7 +2759,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Ce dispositif inédit de formation vise à faire monter en compétence les agents dans le domaine de la science de la donnée, avec le logiciel R. Avec R, le champ des possibles est tel qu’il existe autant d’usages que d’utilisateurs.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2781,7 +2781,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous pilotez un service numérique, suivez une politique publique ou mettez en œuvre une nouvelle démarche ? Le choix des indicateurs est un levier clé pour mesurer l'impact de vos actions, éclairer vos décisions et rendre compte de manière transparente et…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2892,7 +2892,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à approfondir vos connaissances sur l'utilisation des API géographiques. Cette page est faite pour vous ! L'équipe de data.gouv.fr vous propose un guide d'introduction à l'open data qui a vocation à vous accompagner dans vos travaux…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2914,7 +2914,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à approfondir vos connaissances sur l'utilisation des données du cadastre. Cette page est faite pour vous ! L'équipe de data.gouv.fr vous propose un guide sur les données du cadastre afin de vous accompagner dans vos travaux d'exploitation de…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2936,7 +2936,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à approfondir vos connaissances sur l'utilisation des données. Cette page est faite pour vous ! L'équipe de data.gouv.fr vous propose un guide sur les données météorologiques qui a vocation à vous accompagner dans vos travaux d'exploitation de…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -2958,7 +2958,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous cherchez à approfondir vos connaissances sur l'utilisation des données. Cette page est faite pour vous ! L'équipe de data.gouv.fr vous propose un guide sur les API \"Adresse\" de l'IGN qui a vocation à vous accompagner dans vos travaux d'exploitation de…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3025,7 +3025,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Les applications et technologies d’IA sont maintenant intégrées dans nos usages quotidiens. Elles s’invitent aussi dans l’éducation avec, par exemple, la traduction automatique de textes, le dialogue avec un chatbot pédagogique ou la recommandation…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3047,7 +3047,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "L’IA transforme les pratiques de travail et fait émerger de nouveaux enjeux pour les managers : quels usages autoriser ? quelles règles fixer ? comment préserver la qualité du travail, la responsabilité et le collectif ?",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3069,7 +3069,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette formation vise à permettre aux agents RH et aux DRH de la filière numérique publique de découvrir les usages concrets de l’IA générative, d’expérimenter différents outils et de développer des méthodes directement mobilisables dans leur quotidien…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3091,7 +3091,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Un parcours court pour former à l’usage de l’IAg pour les formateurs occasionnels Le parcours est composé de : - un webinaire introductif d'1h - des ressources partagées : 15 masters prompts pour la formation, un guide express pédagogique pour le formateur…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3136,7 +3136,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "À l’heure où l’intelligence artificielle transforme nos systèmes judiciaires, comment garantir l’équité, la transparence et l’indépendance de la justice ?",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3158,7 +3158,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Optimisez votre gestion documentaire avec l'outil Solon ! Cette formation vous permettra de maîtriser toutes les fonctionnalités de Solon pour une gestion simplifiée et efficace de vos textes normatifs.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3180,7 +3180,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Maîtrisez l'art de la rédaction normative avec SOLON-EDILE ! Optimisez la création, la correction et la validation de vos textes normatifs grâce à un outil intuitif et performant.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3202,7 +3202,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Maîtrisez l'outil REPONSES pour une gestion efficace des questions parlementaires ! Rejoignez cette formation pour découvrir toutes les fonctionnalités essentielles de l'outil REPONSES et optimiser la gestion des questions écrites des parlementaires.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3224,7 +3224,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Optimisez la gestion des amendements parlementaires avec SIGNALE ! Cette formation vous permettra de maîtriser l’outil SIGNALE pour une gestion fluide et efficace des amendements parlementaires.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3313,7 +3313,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Développez vos compétences et gagnez en autonomie ! Participez à des formations sur les logiciels libres, des outils performants et accessibles qui transformeront votre façon de travailler.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3335,7 +3335,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Le parcours d’e-learning Game of Code est consacré à l’accessibilité numérique. Il vous apprendra à développer des pages web conformément à quelques-unes des méthodes définies dans le Référentiel général d’amélioration de l’accessibilité (RGAA) et à garantir…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3357,7 +3357,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Vous travaillez sur le web ou vous aimeriez mieux comprendre ses enjeux, même sans être expert·e ? Opquast est la certification de référence pour découvrir et appliquer les bonnes pratiques qui rendent les sites plus fiables, inclusifs, performants et…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3380,7 +3380,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La maîtrise du pilotage des projets numériques est un des facteurs clés de réussite des projets. Cette sécurisation des projets passe par la mise en place d'une méthodologie et un suivi d'étapes précis.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3447,7 +3447,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Au cours de cette formation, vous comprendrez quels sont les enjeux environnementaux de la conception d’un service numérique. Vous découvrirez concrètement comment mettre en œuvre une démarche d’écoconception et comment prendre en main le référentiel général…",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3492,7 +3492,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Présenter les enseignements et les recommandations que l'équipe de DesignGouv (DINUM) tire de son travail continu d'immersion auprès des usagers et d'accompagnement des administrations dans l'amélioration de leurs services en ligne.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3514,7 +3514,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette formation vous explique pourquoi et comment mettre en place la recherche utilisateur dans le cadre d'un projet numérique.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3537,7 +3537,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Pilotez vos projets numériques grâce au marché agile piloté par l’impact. Ce module d'auto-formation pragmatique vous donne toutes les clés pour maîtriser le lot 2 du marché interministériel.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3582,7 +3582,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Maîtrisez les enjeux stratégiques du XXIe siècle. Le numérique est devenu le nouveau théâtre des conflits, où espionnage, sabotage et subversion menacent la stabilité des États et des entreprises.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3604,7 +3604,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Cette formation vous propose des méthodes pour analyser une situation dans le cadre d'un projet, d'un audit ou d'une mission de conseil.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3626,7 +3626,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "La feuille de route de la Direction Interministérielle du Numérique institutionnalise la méthode agile dans les projets numériques de l’État. Dans ce cadre, la communauté de beta.gouv vous propose une journée de rencontre sur la gestion de projets numériques.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3648,7 +3648,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Le Cycle Supérieur du Numérique (CSNum) forme les cadres supérieurs de la fonction publique d’État aux enjeux du numérique. Il vise à apporter les outils et méthodes leur permettant de devenir acteurs de la transformation numérique de l’administration.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3670,7 +3670,7 @@ var FORMATIONS_23_CAMPUS = [
     description: "Le numérique, et les possibilités et usages qu’il offre, affectent la structure de l’environnement judiciaire, la relation aux justiciables, nos organisations et processus métiers.",
     source: "campus",
     cout: "gratuit",
-    cout_detail: "Gratuit (information confirmée par la DNUM)",
+    cout_detail: "Gratuit (information confirmée par l'organisme)",
     officielle: true,
     etat: ""
   },
@@ -3700,3 +3700,4 @@ var FORMATIONS_23_CAMPUS = [
 
 var BASE_FORMATIONS_MAJ = "2026-10-30";
 console.log("✅ " + FORMATIONS_23_CAMPUS.length + " formations disponibles (base du " + BASE_FORMATIONS_MAJ + ")");
+
