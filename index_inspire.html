@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlléluIA — Diagnostic formation IA · DNUM</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div class="flagbar"><span></span><span></span><span></span></div>
+
+<header class="masthead">
+  <div class="masthead-text">
+    <p class="eyebrow">DNUM · Direction du numérique · Diagnostic formation IA</p>
+    <h1 class="title">AlléluIA</h1>
+    <p class="lede">AlléluIA vous aide, vous et vos équipes, à tirer parti de l'IA pour alléger le travail quotidien : comptes rendus, tâches répétitives, recherche d'information, traitement de données. En quelques minutes, chacun situe son niveau et indique ce qui lui fait perdre du temps. AlléluIA propose alors un parcours de formation sur mesure, choisi parmi <span id="nb-formations">—</span> formations du Campus du Numérique et d'autres sources publiques (FUN-MOOC, Bpifrance Université, ministères, Pix), du premier pas à l'usage autonome. Chaque fiche indique sa source et son coût : gratuit, payant ou non précisé.</p>
+    <p class="lede" style="margin-top:10px;">Cadres, vous signalez les irritants de votre équipe, et nous vous orientons vers la formation qui y répond.</p>
+  </div>
+</header>
+
+<div class="banner-maj" id="banner-maj" hidden></div>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" id="tab-btn-rubriques" aria-selected="true" aria-controls="tab-rubriques">🗺️ Rubriques INSPIRE</button>
+  <button role="tab" id="tab-btn-agent" aria-selected="false" aria-controls="tab-agent">Agent</button>
+  <button role="tab" id="tab-btn-manager" aria-selected="false" aria-controls="tab-manager">Encadrant</button>
+  <button role="tab" id="tab-btn-mes-formations" aria-selected="false" aria-controls="tab-mes-formations">✨ Mes Formations</button>
+  <button role="tab" id="tab-btn-formations" aria-selected="false" aria-controls="tab-formations">Recherche Formations</button>
+</nav>
+
+<main>
+
+  <!-- ===== RUBRIQUES INSPIRE ===== -->
+  <section class="panel" id="tab-rubriques" role="tabpanel" aria-labelledby="tab-btn-rubriques">
+    <div class="article">
+      <div class="article-head"><span class="article-num">🗺️</span><h3 class="article-title">Rubriques thématiques INSPIRE</h3></div>
+      <p class="article-hint">Explorez les formations par rubrique thématique. Sélectionnez une rubrique pour voir les sous-thèmes et formations associées.</p>
+      
+      <!-- ÉCRAN 1: LISTE RUBRIQUES -->
+      <div id="screen-rubriques">
+        <div class="search-bar">
+          <input type="text" id="search-rubriques" placeholder="🔍 Rechercher une rubrique..." style="width: 100%; padding: 10px; margin-bottom: 12px;">
+        </div>
+        
+        <div id="rubriques-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px;">
+          <!-- Rubriques seront générées ici -->
+        </div>
+      </div>
+
+      <!-- ÉCRAN 2: DÉTAIL RUBRIQUE -->
+      <div id="screen-detail" style="display: none;">
+        <button class="btn" onclick="backToRubriques()" style="margin-bottom: 20px;">← Retour aux rubriques</button>
+        
+        <div style="margin-bottom: 20px;">
+          <h3 style="font-size: 1.5rem; margin-bottom: 8px;"><span id="detail-icon"></span> <span id="detail-name"></span></h3>
+          <p id="detail-desc" style="color: var(--ink-soft); margin: 0;"></p>
+        </div>
+
+        <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 12px; margin-top: 20px;">Sous-thèmes :</h4>
+        <div id="subthemes-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px;">
+          <!-- Sous-thèmes seront générés ici -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AGENT ===== -->
+  <section class="panel" id="tab-agent" role="tabpanel" aria-labelledby="tab-btn-agent" hidden>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">01</span><h3 class="article-title">Votre fiche de poste</h3></div>
+      <p class="article-hint">Sélectionnez votre fiche de poste (PDF, Word, etc.) ou décrivez en quelques mots les tâches de votre poste où l'IA pourrait avoir un intérêt. Le fichier reste sur votre poste et n'est jamais transmis.</p>
+      <div class="field">
+        <label class="field-label">Fiche de poste (optionnel)</label>
+        <div class="file-upload-zone" id="dropzone">
+          <p>📁 Cliquez ou glissez votre fichier ici</p>
+          <input type="file" id="fiche-file" accept=".pdf,.docx,.doc,.txt,.odt">
+          <div class="file-info">Formats acceptés : PDF, Word (DOCX/DOC), Texte (TXT), OpenDocument (ODT)</div>
+        </div>
+        <div id="file-status"></div>
+      </div>
+      <div class="field">
+        <label class="field-label">Ou décrivez votre poste en quelques mots</label>
+        <textarea id="fp-text" placeholder="ex. Production de rapports cartographiques mensuels, gestion de la base SIG communale…"></textarea>
+      </div>
+    </div>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">02</span><h3 class="article-title">Votre niveau actuel</h3></div>
+      <p class="article-hint">Pour chaque axe, situez votre usage actuel de l'IA générative — pas votre usage souhaité.</p>
+      <div id="niveaux-wrap"></div>
+    </div>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">03</span><h3 class="article-title">Vos cas d'usage au quotidien</h3></div>
+      <p class="article-hint">Cochez les situations où l'IA vous serait ou vous est déjà utile.</p>
+      <div class="checklist" id="agent-casusage"></div>
+      <details style="margin:12px 0 0;">
+        <summary style="cursor:pointer; font-size:13.5px; color:var(--ink-soft);">Autres besoins numériques (sécurité, projet, conception, numérique responsable, stratégie)</summary>
+        <div class="checklist" id="agent-casusage-autres" style="margin-top:8px;"></div>
+      </details>
+    </div>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">04</span><h3 class="article-title">Vos coordonnées (facultatif)</h3></div>
+      <div class="field-row">
+        <div class="field">
+          <label class="field-label" for="agent-nom">Nom / initiales</label>
+          <input type="text" id="agent-nom" placeholder="ex. R. Faucher">
+        </div>
+        <div class="field">
+          <label class="field-label" for="agent-service">Service</label>
+          <input type="text" id="agent-service" placeholder="ex. DNUM / Pôle géomatique">
+        </div>
+      </div>
+    </div>
+
+    <div class="article" style="border-bottom:none; padding-bottom:0;">
+      <button class="btn" id="agent-submit-btn">Générer mon diagnostic</button>
+      <div id="agent-result" hidden></div>
+    </div>
+
+  </section>
+
+  <!-- ===== ENCADRANT ===== -->
+  <section class="panel" id="tab-manager" role="tabpanel" aria-labelledby="tab-btn-manager" hidden>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">01</span><h3 class="article-title">Irritant observé</h3></div>
+      <p class="article-hint">Ce que vous constatez réellement dans votre équipe — pas ce que les agents demandent, mais ce qui vous fait perdre du temps ou provoque des erreurs.</p>
+      <div class="field-row">
+        <div class="field">
+          <label class="field-label" for="mgr-service">Service / équipe</label>
+          <input type="text" id="mgr-service" placeholder="ex. Unité SIG Var">
+        </div>
+        <div class="field">
+          <label class="field-label" for="mgr-temps">Temps estimé perdu</label>
+          <select id="mgr-temps">
+            <option value="">—</option>
+            <option value="ponctuel">Ponctuel, difficile à chiffrer</option>
+            <option value="1-2h">1 à 2 h / semaine</option>
+            <option value="3-5h">3 à 5 h / semaine</option>
+            <option value="5h+">Plus de 5 h / semaine</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="mgr-desc">Description de l'irritant</label>
+        <textarea id="mgr-desc" placeholder="ex. Rédaction répétitive de comptes rendus de chantier, saisie manuelle de métadonnées SIG…"></textarea>
+      </div>
+    </div>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">02</span><h3 class="article-title">Cas d'usage concernés</h3></div>
+      <div class="checklist" id="mgr-casusage"></div>
+      <details style="margin:12px 0 0;">
+        <summary style="cursor:pointer; font-size:13.5px; color:var(--ink-soft);">Autres besoins numériques (sécurité, projet, conception, numérique responsable, stratégie)</summary>
+        <div class="checklist" id="mgr-casusage-autres" style="margin-top:8px;"></div>
+      </details>
+    </div>
+
+    <div class="article" style="border-bottom:none; padding-bottom:0;">
+      <button class="btn" id="mgr-submit-btn">Voir les formations adaptées</button>
+      <div id="mgr-result" hidden></div>
+    </div>
+
+  </section>
+
+  <!-- ===== MES FORMATIONS ===== -->
+  <section class="panel" id="tab-mes-formations" role="tabpanel" aria-labelledby="tab-btn-mes-formations" hidden>
+    <div class="article">
+      <div class="article-head"><span class="article-num">✨</span><h3 class="article-title">Formations recommandées pour vous</h3></div>
+      <p class="article-hint">Basées sur votre diagnostic, voici les formations les plus adaptées à vos besoins et à votre niveau.</p>
+      <div id="recommandations-container">
+        <p class="empty-state">Complétez d'abord le diagnostic Agent ou Encadrant pour voir les formations recommandées.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECHERCHE ===== -->
+  <section class="panel" id="tab-formations" role="tabpanel" aria-labelledby="tab-btn-formations" hidden>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">01</span><h3 class="article-title">Rechercher des formations</h3></div>
+      <p class="article-hint">Trouvez des formations en ligne adaptées à vos besoins. Accès direct aux sites officiels.</p>
+
+      <div class="portails-section">
+        <h3>🌐 Accès rapide aux sites officiels</h3>
+        <p class="portails-hint">Cliquez pour accéder directement aux portails de formation.</p>
+        <div class="portails-grid" id="portails-container"></div>
+      </div>
+
+      <div class="search-filters">
+        <input type="text" id="search-keyword" placeholder="Rechercher (ex: Python, ChatGPT, données)..." style="flex: 1; min-width: 200px;">
+        <select id="search-domain">
+          <option value="">Tous les domaines</option>
+          <option value="general">Culture générale IA</option>
+          <option value="sig">SIG / Géomatique</option>
+          <option value="data">Données et indicateurs</option>
+          <option value="code">Code et automatisation</option>
+          <option value="redaction">Rédaction et communication</option>
+          <option value="cadre">Cadre, droit et éthique</option>
+          <option value="outils">Outils, logiciels libres, accessibilité</option>
+          <option value="animation">Former, animer, accompagner</option>
+          <option value="securite">Sécurité et infrastructures</option>
+          <option value="responsable">Numérique responsable</option>
+          <option value="conception">Conception de services numériques</option>
+          <option value="projet">Projets et méthodes agiles</option>
+          <option value="strategie">Stratégie et transformation numérique</option>
+        </select>
+        <select id="search-niveau">
+          <option value="">Tous niveaux</option>
+          <option value="Débutant">Débutant</option>
+          <option value="Intermédiaire">Intermédiaire</option>
+          <option value="Avancé">Avancé</option>
+        </select>
+        <select id="search-modalite">
+          <option value="">Toutes modalités</option>
+          <option value="En ligne">En ligne</option>
+          <option value="Présentiel">Présentiel</option>
+          <option value="Hybride">Hybride</option>
+        </select>
+        <select id="search-source">
+          <option value="">Toutes sources</option>
+          <option value="campus">Campus du numérique</option>
+          <option value="fun-mooc">FUN-MOOC</option>
+          <option value="bpifrance">Bpifrance Université</option>
+          <option value="ministere">Ministère</option>
+          <option value="pix">Pix</option>
+        </select>
+        <select id="search-cout">
+          <option value="">Tous coûts</option>
+          <option value="gratuit">Gratuit</option>
+          <option value="payant">Payant</option>
+          <option value="inconnu">Coût non précisé</option>
+        </select>
+        <button class="btn" onclick="searchFormations()">🔍 Rechercher</button>
+        <button class="btn secondary" onclick="displayAllFormations()">📋 Toutes les formations</button>
+      </div>
+
+      <div id="formations-container"></div>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="foot">
+  AlléluIA — version autonome. Vos réponses restent dans votre navigateur et ne sont transmises à aucun serveur.
+</footer>
+
+<!-- Base de formations et moteur de recommandation (fichiers externes, mis à jour mensuellement) -->
+<!-- Base de formations et moteur de recommandation (fichiers externes, mis à jour mensuellement) -->
+<script src="base/formations.js"></script>
+<script src="rubriques_mapping_inline.js"></script>
+<script src="recommandations.js"></script>
+<script src="app.js"></script>
+
+<script>
+// Charger le mapping des rubriques-formations
+const MAPPING_RUBRIQUES = {
+  "rubriques_formations": typeof RUBRIQUES_FORMATIONS_DATA !== 'undefined' ? RUBRIQUES_FORMATIONS_DATA.rubriques_formations : []
+};
+
+// ===== RUBRIQUES INSPIRE (20 rubriques: 19 INSPIRE + 1 IA) =====
+const RUBRIQUES_INSPIRE = [
+  {id: 1, name: "Intelligence Artificielle", icon: "🤖", desc: "IA générative et apprentissage automatique", subthemes: ["IA générative", "ChatGPT et LLM", "Apprentissage automatique", "Vision par ordinateur", "Traitement du langage naturel"]},
+  {id: 2, name: "Agriculture", icon: "🌾", desc: "Données agricoles et exploitation des terres", subthemes: ["Cultures et productions", "Sols et fertilité", "Exploitations agricoles", "Rendements", "Méthodes de culture"]},
+  {id: 3, name: "Air et climat", icon: "☀️", desc: "Qualité de l'air et données climatiques", subthemes: ["Pollution atmosphérique", "Météorologie", "Changements climatiques", "Indice de qualité de l'air", "Prévisions climatiques"]},
+  {id: 4, name: "Aménagement et urbanisme", icon: "🏙️", desc: "Planification urbaine et occupation des terres", subthemes: ["Zones urbaines", "Plans d'urbanisme", "Transports urbains", "Espaces verts", "Développement urbain"]},
+  {id: 5, name: "Biodiversité et nature", icon: "🦋", desc: "Flore, faune et habitats naturels", subthemes: ["Espèces protégées", "Habitats naturels", "Aires protégées", "Inventaires faunistiques", "Corridors écologiques"]},
+  {id: 6, name: "Cadastre et propriété", icon: "📐", desc: "Parcelles cadastrales et droits fonciers", subthemes: ["Parcelles cadastrales", "Propriétés", "Adresses postales", "Limites foncières", "Références cadastrales"]},
+  {id: 7, name: "Côtes et mers", icon: "🌊", desc: "Données littorales et marines", subthemes: ["Zones côtières", "Ressources marines", "Navigation maritime", "Ligne de côte", "Zones marines protégées"]},
+  {id: 8, name: "Eau douce", icon: "💧", desc: "Hydrographie et ressources en eau", subthemes: ["Fleuves et rivières", "Lacs et étendues", "Aquifères", "Bassins versants", "Débits hydrologiques"]},
+  {id: 9, name: "Énergie", icon: "⚡", desc: "Ressources énergétiques et installations", subthemes: ["Centrales de production", "Réseaux de transport", "Sources renouvelables", "Efficacité énergétique", "Consommation d'énergie"]},
+  {id: 10, name: "Géologie et minéraux", icon: "🪨", desc: "Formations géologiques et ressources minérales", subthemes: ["Formations géologiques", "Gisements minéraux", "Carrières", "Stratigraphie", "Ressources du sous-sol"]},
+  {id: 11, name: "Hygiène et santé", icon: "🏥", desc: "Données sanitaires et épidémiologiques", subthemes: ["Équipements sanitaires", "Données épidémiologiques", "Qualité de l'eau", "Maladies", "Santé publique"]},
+  {id: 12, name: "Imagerie et cartographie", icon: "📸", desc: "Orthophotographies et images géoréférencées", subthemes: ["Orthophotographies", "Images satellites", "Couches de fond", "Images aériennes", "Données raster"]},
+  {id: 13, name: "Infrastructure et services", icon: "🔧", desc: "Réseaux et services publics", subthemes: ["Électricité", "Télécommunications", "Distribution d'eau", "Assainissement", "Réseaux routiers"]},
+  {id: 14, name: "Limite administrative", icon: "🏛️", desc: "Frontières et divisions administratives", subthemes: ["Frontières nationales", "Régions", "Communes", "Départements", "Intercommunalités"]},
+  {id: 15, name: "Outils de base", icon: "📍", desc: "Systèmes de référence et grilles", subthemes: ["Systèmes de coordonnées", "Grilles régulières", "Projections", "Références géographiques", "Systèmes géodésiques"]},
+  {id: 16, name: "Relief et topographie", icon: "⛰️", desc: "Altitudes et modèles numériques de terrain", subthemes: ["MNT/DEM", "Hypsographie", "Pentes et aspects", "Altitudes", "Bathymétrie"]},
+  {id: 17, name: "Ressources naturelles", icon: "🌱", desc: "Gestion des ressources et environnement", subthemes: ["Forêts", "Sols", "Zones humides", "Prairies", "Couverture végétale"]},
+  {id: 18, name: "Risques naturels", icon: "⚠️", desc: "Aléas et zones de danger", subthemes: ["Zones d'inondation", "Zones sismiques", "Glissements de terrain", "Avalanches", "Feux de forêt"]},
+  {id: 19, name: "Société et gouvernance", icon: "👥", desc: "Données socio-économiques", subthemes: ["Population", "Emploi", "Éducation", "Revenus", "Indicateurs sociaux"]},
+  {id: 20, name: "Transports et mobilité", icon: "🚗", desc: "Réseaux de transport et infrastructures", subthemes: ["Réseaux routiers", "Chemins de fer", "Transports publics", "Pistes cyclables", "Stationnement"]}
+];
+
+let selectedRubrique = null;
+
+// Obtenir les formations pour une rubrique
+function getFormationsForRubrique(rubriqueId) {
+  const formations = [];
+  MAPPING_RUBRIQUES.rubriques_formations.forEach(item => {
+    const isAssigned = item.rubriques_assignees.some(r => r.rubrique_id === rubriqueId);
+    if (isAssigned) {
+      const formation = FORMATIONS_23_CAMPUS.find(f => f.id === item.formation_id);
+      if (formation) {
+        const rubriqueInfo = item.rubriques_assignees.find(r => r.rubrique_id === rubriqueId);
+        formations.push({...formation, pertinence: rubriqueInfo.pertinence});
+      }
+    }
+  });
+  return formations.sort((a, b) => b.pertinence - a.pertinence).slice(0, 10); // Top 10
+}
+
+// Afficher les rubriques au chargement
+function renderRubriques(rubriques = RUBRIQUES_INSPIRE) {
+  const grid = document.getElementById('rubriques-grid');
+  grid.innerHTML = rubriques.map(rubrique => `
+    <div style="background: var(--surface-muted); border: 1px solid var(--border); border-radius: 8px; padding: 14px; cursor: pointer; transition: all 0.2s;" onclick="selectRubrique(${rubrique.id})" onmouseover="this.style.borderColor='var(--primary)'; this.style.boxShadow='0 4px 12px rgba(30,58,95,0.2)'" onmouseout="this.style.borderColor='var(--border)'; this.style.boxShadow='none'">
+      <div style="font-size: 2rem; margin-bottom: 8px;">${rubrique.icon}</div>
+      <div style="font-size: 0.95rem; font-weight: 700; color: var(--ink); margin-bottom: 4px;">${rubrique.name}</div>
+      <div style="font-size: 0.8rem; color: var(--ink-faint);">${rubrique.desc}</div>
+      <div style="font-size: 0.75rem; color: var(--accent); margin-top: 8px; font-weight: 600;">${getFormationsForRubrique(rubrique.id).length} formations</div>
+    </div>
+  `).join('');
+}
+
+// Sélectionner une rubrique
+function selectRubrique(rubriqueId) {
+  selectedRubrique = RUBRIQUES_INSPIRE.find(r => r.id === rubriqueId);
+  if (!selectedRubrique) return;
+  
+  // Basculer vers écran détail
+  document.getElementById('screen-rubriques').style.display = 'none';
+  document.getElementById('screen-detail').style.display = 'block';
+  
+  // Remplir le détail
+  document.getElementById('detail-icon').textContent = selectedRubrique.icon;
+  document.getElementById('detail-name').textContent = selectedRubrique.name;
+  document.getElementById('detail-desc').textContent = selectedRubrique.desc;
+  
+  // Afficher sous-thèmes
+  renderSubthemes();
+}
+
+// Afficher les sous-thèmes avec formations
+function renderSubthemes() {
+  const container = document.getElementById('subthemes-container');
+  const formations = getFormationsForRubrique(selectedRubrique.id);
+  
+  container.innerHTML = selectedRubrique.subthemes.map((sub, idx) => `
+    <div style="background: var(--surface-muted); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px; padding: 12px; cursor: pointer; transition: all 0.2s;" onclick="toggleSubthemeDetails(this)" onmouseover="this.style.boxShadow='0 2px 8px rgba(169,120,31,0.2)'" onmouseout="this.style.boxShadow='none'">
+      <div style="font-size: 0.75rem; color: var(--accent); font-weight: 700; margin-bottom: 4px;">SOUS-THÈME ${idx + 1}</div>
+      <div style="font-size: 0.95rem; font-weight: 700; color: var(--ink);">${sub}</div>
+      <div style="font-size: 0.75rem; color: var(--ink-faint); margin-top: 6px;">📚 ${formations.length} formations disponibles</div>
+      <div class="subtheme-details" style="display: none; margin-top: 12px; border-top: 1px solid var(--border); padding-top: 12px;">
+        ${formations.map(f => `
+          <div style="background: #0a0f1e; border-left: 3px solid var(--accent); padding: 8px 10px; border-radius: 4px; margin-bottom: 8px; font-size: 0.8rem; color: var(--txt);">
+            <div style="font-weight: 700; margin-bottom: 2px;">${f.title}</div>
+            <div style="font-size: 0.75rem; color: var(--ink-faint);">📊 Pertinence: ${f.pertinence}/10 | ${f.provider}</div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  `).join('');
+}
+
+// Toggle sous-thème détails
+function toggleSubthemeDetails(element) {
+  const details = element.querySelector('.subtheme-details');
+  if (details.style.display === 'none') {
+    details.style.display = 'block';
+  } else {
+    details.style.display = 'none';
+  }
+}
+
+// Revenir à la liste des rubriques
+function backToRubriques() {
+  document.getElementById('screen-detail').style.display = 'none';
+  document.getElementById('screen-rubriques').style.display = 'block';
+  selectedRubrique = null;
+}
+
+// Recherche rubriques
+document.addEventListener('DOMContentLoaded', function() {
+  const searchInput = document.getElementById('search-rubriques');
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      const query = e.target.value.toLowerCase();
+      const filtered = RUBRIQUES_INSPIRE.filter(r => 
+        r.name.toLowerCase().includes(query) || 
+        r.desc.toLowerCase().includes(query)
+      );
+      renderRubriques(filtered);
+    });
+  }
+  
+  // Initialisation
+  renderRubriques();
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlléluIA — Diagnostic formation IA ·</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div class="flagbar"><span></span><span></span><span></span></div>
+
+<header class="masthead">
+  <div class="masthead-text">
+    <p class="eyebrow"> Diagnostic formation IA</p>
+    <h1 class="title">AlléluIA</h1>
+    <p class="lede">AlléluIA vous aide, vous et vos équipes, à tirer parti de l'IA pour alléger le travail quotidien : comptes rendus, tâches répétitives, recherche d'information, traitement de données. En quelques minutes, chacun situe son niveau et indique ce qui lui fait perdre du temps. AlléluIA propose alors un parcours de formation sur mesure, choisi parmi <span id="nb-formations">—</span> formations du Campus du Numérique et d'autres sources publiques (FUN-MOOC, Bpifrance Université, ministères, Pix), du premier pas à l'usage autonome. Chaque fiche indique sa source et son coût : gratuit, payant ou non précisé.</p>
+    <p class="lede" style="margin-top:10px;">Cadres, vous signalez les irritants de votre équipe, et nous vous orientons vers la formation qui y répond.</p>
+  </div>
+</header>
+
+<div class="banner-maj" id="banner-maj" hidden></div>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" id="tab-btn-agent" aria-selected="true" aria-controls="tab-agent">Agent</button>
+  <button role="tab" id="tab-btn-manager" aria-selected="false" aria-controls="tab-manager">Encadrant</button>
+  <button role="tab" id="tab-btn-mes-formations" aria-selected="false" aria-controls="tab-mes-formations">✨ Mes Formations</button>
+  <button role="tab" id="tab-btn-formations" aria-selected="false" aria-controls="tab-formations">Recherche Formations</button>
+</nav>
+
+<main>
+
+  <!-- ===== AGENT ===== -->
+  <section class="panel" id="tab-agent" role="tabpanel" aria-labelledby="tab-btn-agent">
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">01</span><h3 class="article-title">Votre fiche de poste</h3></div>
+      <p class="article-hint">Sélectionnez votre fiche de poste (PDF, Word, etc.) ou décrivez en quelques mots les tâches de votre poste où l'IA pourrait avoir un intérêt. Le fichier reste sur votre poste et n'est jamais transmis.</p>
+      <div class="field">
+        <label class="field-label">Fiche de poste (optionnel)</label>
+        <div class="file-upload-zone" id="dropzone">
+          <p>📁 Cliquez ou glissez votre fichier ici</p>
+          <input type="file" id="fiche-file" accept=".pdf,.docx,.doc,.txt,.odt">
+          <div class="file-info">Formats acceptés : PDF, Word (DOCX/DOC), Texte (TXT), OpenDocument (ODT)</div>
+        </div>
+        <div id="file-status"></div>
+      </div>
+      <div class="field">
+        <label class="field-label">Ou décrivez votre poste en quelques mots</label>
+        <textarea id="fp-text" placeholder="ex. Production de rapports cartographiques mensuels, gestion de la base SIG communale…"></textarea>
+      </div>
+    </div>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">02</span><h3 class="article-title">Votre niveau actuel</h3></div>
+      <p class="article-hint">Pour chaque axe, situez votre usage actuel de l'IA générative — pas votre usage souhaité.</p>
+      <div id="niveaux-wrap"></div>
+    </div>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">03</span><h3 class="article-title">Vos cas d'usage au quotidien</h3></div>
+      <p class="article-hint">Cochez les situations où l'IA vous serait ou vous est déjà utile.</p>
+      <div class="checklist" id="agent-casusage"></div>
+      <details style="margin:12px 0 0;">
+        <summary style="cursor:pointer; font-size:13.5px; color:var(--ink-soft);">Autres besoins numériques (sécurité, projet, conception, numérique responsable, stratégie)</summary>
+        <div class="checklist" id="agent-casusage-autres" style="margin-top:8px;"></div>
+      </details>
+    </div>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">04</span><h3 class="article-title">Vos coordonnées (facultatif)</h3></div>
+      <div class="field-row">
+        <div class="field">
+          <label class="field-label" for="agent-nom">Nom / initiales</label>
+          <input type="text" id="agent-nom" placeholder="ex. R. Faucher">
+        </div>
+        <div class="field">
+          <label class="field-label" for="agent-service">Service</label>
+          <input type="text" id="agent-service" placeholder="ex.votre service">
+        </div>
+      </div>
+    </div>
+
+    <div class="article" style="border-bottom:none; padding-bottom:0;">
+      <button class="btn" id="agent-submit-btn">Générer mon diagnostic</button>
+      <div id="agent-result" hidden></div>
+    </div>
+
+  </section>
+
+  <!-- ===== ENCADRANT ===== -->
+  <section class="panel" id="tab-manager" role="tabpanel" aria-labelledby="tab-btn-manager" hidden>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">01</span><h3 class="article-title">Irritant observé</h3></div>
+      <p class="article-hint">Ce que vous constatez réellement dans votre équipe — pas ce que les agents demandent, mais ce qui vous fait perdre du temps ou provoque des erreurs.</p>
+      <div class="field-row">
+        <div class="field">
+          <label class="field-label" for="mgr-service">Service / équipe</label>
+          <input type="text" id="mgr-service" placeholder="ex. Unité du Var">
+        </div>
+        <div class="field">
+          <label class="field-label" for="mgr-temps">Temps estimé perdu</label>
+          <select id="mgr-temps">
+            <option value="">—</option>
+            <option value="ponctuel">Ponctuel, difficile à chiffrer</option>
+            <option value="1-2h">1 à 2 h / semaine</option>
+            <option value="3-5h">3 à 5 h / semaine</option>
+            <option value="5h+">Plus de 5 h / semaine</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label class="field-label" for="mgr-desc">Description de l'irritant</label>
+        <textarea id="mgr-desc" placeholder="ex. Rédaction répétitive de comptes rendus de chantier, saisie manuelle de métadonnées SIG…"></textarea>
+      </div>
+    </div>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">02</span><h3 class="article-title">Cas d'usage concernés</h3></div>
+      <div class="checklist" id="mgr-casusage"></div>
+      <details style="margin:12px 0 0;">
+        <summary style="cursor:pointer; font-size:13.5px; color:var(--ink-soft);">Autres besoins numériques (sécurité, projet, conception, numérique responsable, stratégie)</summary>
+        <div class="checklist" id="mgr-casusage-autres" style="margin-top:8px;"></div>
+      </details>
+    </div>
+
+    <div class="article" style="border-bottom:none; padding-bottom:0;">
+      <button class="btn" id="mgr-submit-btn">Voir les formations adaptées</button>
+      <div id="mgr-result" hidden></div>
+    </div>
+
+  </section>
+
+  <!-- ===== MES FORMATIONS ===== -->
+  <section class="panel" id="tab-mes-formations" role="tabpanel" aria-labelledby="tab-btn-mes-formations" hidden>
+    <div class="article">
+      <div class="article-head"><span class="article-num">✨</span><h3 class="article-title">Formations recommandées pour vous</h3></div>
+      <p class="article-hint">Basées sur votre diagnostic, voici les formations les plus adaptées à vos besoins et à votre niveau.</p>
+      <div id="recommandations-container">
+        <p class="empty-state">Complétez d'abord le diagnostic Agent ou Encadrant pour voir les formations recommandées.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECHERCHE ===== -->
+  <section class="panel" id="tab-formations" role="tabpanel" aria-labelledby="tab-btn-formations" hidden>
+
+    <div class="article">
+      <div class="article-head"><span class="article-num">01</span><h3 class="article-title">Rechercher des formations</h3></div>
+      <p class="article-hint">Trouvez des formations en ligne adaptées à vos besoins. Accès direct aux sites officiels.</p>
+
+      <div class="portails-section">
+        <h3>🌐 Accès rapide aux sites officiels</h3>
+        <p class="portails-hint">Cliquez pour accéder directement aux portails de formation.</p>
+        <div class="portails-grid" id="portails-container"></div>
+      </div>
+
+      <div class="search-filters">
+        <input type="text" id="search-keyword" placeholder="Rechercher (ex: Python, ChatGPT, données)..." style="flex: 1; min-width: 200px;">
+        <select id="search-domain">
+          <option value="">Tous les domaines</option>
+          <option value="general">Culture générale IA</option>
+          <option value="sig">SIG / Géomatique</option>
+          <option value="data">Données et indicateurs</option>
+          <option value="code">Code et automatisation</option>
+          <option value="redaction">Rédaction et communication</option>
+          <option value="cadre">Cadre, droit et éthique</option>
+          <option value="outils">Outils, logiciels libres, accessibilité</option>
+          <option value="animation">Former, animer, accompagner</option>
+          <option value="securite">Sécurité et infrastructures</option>
+          <option value="responsable">Numérique responsable</option>
+          <option value="conception">Conception de services numériques</option>
+          <option value="projet">Projets et méthodes agiles</option>
+          <option value="strategie">Stratégie et transformation numérique</option>
+        </select>
+        <select id="search-niveau">
+          <option value="">Tous niveaux</option>
+          <option value="Débutant">Débutant</option>
+          <option value="Intermédiaire">Intermédiaire</option>
+          <option value="Avancé">Avancé</option>
+        </select>
+        <select id="search-modalite">
+          <option value="">Toutes modalités</option>
+          <option value="En ligne">En ligne</option>
+          <option value="Présentiel">Présentiel</option>
+          <option value="Hybride">Hybride</option>
+        </select>
+        <select id="search-source">
+          <option value="">Toutes sources</option>
+          <option value="campus">Campus du numérique</option>
+          <option value="fun-mooc">FUN-MOOC</option>
+          <option value="bpifrance">Bpifrance Université</option>
+          <option value="ministere">Ministère</option>
+          <option value="pix">Pix</option>
+        </select>
+        <select id="search-cout">
+          <option value="">Tous coûts</option>
+          <option value="gratuit">Gratuit</option>
+          <option value="payant">Payant</option>
+          <option value="inconnu">Coût non précisé</option>
+        </select>
+        <button class="btn" onclick="searchFormations()">🔍 Rechercher</button>
+        <button class="btn secondary" onclick="displayAllFormations()">📋 Toutes les formations</button>
+      </div>
+
+      <div id="formations-container"></div>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="foot">
+  AlléluIA — version autonome. Vos réponses restent dans votre navigateur et ne sont transmises à aucun serveur.
+</footer>
+
+<!-- Base de formations et moteur de recommandation (fichiers externes, mis à jour mensuellement) -->
+<script src="base/formations.js"></script>
+<script src="recommandations.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

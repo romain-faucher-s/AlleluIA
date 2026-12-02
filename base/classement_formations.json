@@ -1,0 +1,874 @@
+[
+  {
+    "id": 1,
+    "titre": "3 minutes pour comprendre : intelligence artificielle et données",
+    "domain": "general",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 1: Comprendre l'IA"
+  },
+  {
+    "id": 2,
+    "titre": "Objectif IA : Initiez-vous à l'intelligence artificielle",
+    "domain": "general",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 1: Comprendre l'IA"
+  },
+  {
+    "id": 3,
+    "titre": "MOOC Introduction à l'Intelligence Artificielle",
+    "domain": "general",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 1: Comprendre l'IA"
+  },
+  {
+    "id": 4,
+    "titre": "MOOC L'IA et la transformation numérique au sein de l’administration publique",
+    "domain": "general",
+    "level": "Intermédiaire",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 1: Comprendre l'IA"
+  },
+  {
+    "id": 5,
+    "titre": "Le numérique dans tous ses États",
+    "domain": "general",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 1: Comprendre l'IA"
+  },
+  {
+    "id": 6,
+    "titre": "Guide 1 : Introduction à l'Open Data",
+    "domain": "data",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 2: Comprendre les données"
+  },
+  {
+    "id": 7,
+    "titre": "Découverte de l'Open Data",
+    "domain": "data",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 2: Comprendre les données"
+  },
+  {
+    "id": 8,
+    "titre": "Kit Datacculturation",
+    "domain": "data",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 2: Comprendre les données"
+  },
+  {
+    "id": 9,
+    "titre": "Interopérabilité : cours introductif",
+    "domain": "data",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 2: Comprendre les données"
+  },
+  {
+    "id": 10,
+    "titre": "Data et API",
+    "domain": "data",
+    "level": "Intermédiaire",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 2: Comprendre les données"
+  },
+  {
+    "id": 18,
+    "titre": "Découvrir les IA génératives",
+    "domain": "general",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 3: Découvrir l'IA générative"
+  },
+  {
+    "id": 24,
+    "titre": "L'IA et moi",
+    "domain": "general",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 3: Découvrir l'IA générative"
+  },
+  {
+    "id": 19,
+    "titre": "Atelier de pratique du prompting",
+    "domain": "redaction",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 4: Rédiger et s'exercer au prompting"
+  },
+  {
+    "id": 22,
+    "titre": "Initiation en ligne gratuite : les no-code ops",
+    "domain": "code",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 5: Automatiser et coder"
+  },
+  {
+    "id": 11,
+    "titre": "Guide 2 : Traitement et analyse de données",
+    "domain": "data",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 6: Traitement et analyse de données"
+  },
+  {
+    "id": 12,
+    "titre": "Formations et tutoriels sur la datascience et le traitement statistique",
+    "domain": "code",
+    "level": "Avancé",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 6: Traitement et analyse de données"
+  },
+  {
+    "id": 13,
+    "titre": "Formations R : Faire du logiciel R une nouvelle opportunité dans le traitement des données",
+    "domain": "code",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 6: Traitement et analyse de données"
+  },
+  {
+    "id": 14,
+    "titre": "Guide 3 : Utilisation des API géographiques",
+    "domain": "sig",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 7: Applications géographiques"
+  },
+  {
+    "id": 15,
+    "titre": "Guide 4 : Utilisation des données du cadastre",
+    "domain": "sig",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 7: Applications géographiques"
+  },
+  {
+    "id": 16,
+    "titre": "Guide 5 : Utilisation des données météorologiques",
+    "domain": "sig",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 7: Applications géographiques"
+  },
+  {
+    "id": 17,
+    "titre": "Guide 6 : Utilisation de l'API Adresse de l'IGN",
+    "domain": "sig",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 7: Applications géographiques"
+  },
+  {
+    "id": 23,
+    "titre": "Intelligence artificielle pour et par les enseignants",
+    "domain": "general",
+    "level": "Avancé",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 8: Applications métier spécialisées"
+  },
+  {
+    "id": 25,
+    "titre": "IAg et Management",
+    "domain": "general",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 8: Applications métier spécialisées"
+  },
+  {
+    "id": 26,
+    "titre": "Intelligence artificielle et ressources humaines : passez à la pratique",
+    "domain": "animation",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 8: Applications métier spécialisées"
+  },
+  {
+    "id": 27,
+    "titre": "Communauté d'apprentissage IAg",
+    "domain": "general",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 3: Découvrir l'IA générative"
+  },
+  {
+    "id": 28,
+    "titre": "IAg pour le formateur occasionnel",
+    "domain": "animation",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 8: Applications métier spécialisées"
+  },
+  {
+    "id": 29,
+    "titre": "IA, Justice, et Etat de droit",
+    "domain": "cadre",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 9: Cadre, droit et éthique"
+  },
+  {
+    "id": 30,
+    "titre": "Jeu Sérieux : Concevoir des indicateurs",
+    "domain": "data",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 6: Traitement et analyse de données"
+  },
+  {
+    "id": 31,
+    "titre": "Rédaction : simplifier l'information pour les usagers",
+    "domain": "redaction",
+    "level": "Débutant",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 4: Rédiger et s'exercer au prompting"
+  },
+  {
+    "id": 32,
+    "titre": "L'outil de gestion des textes normatifs de leur rédaction jusqu'à leur publication au JO : SOLON",
+    "domain": "cadre",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 9: Cadre, droit et éthique"
+  },
+  {
+    "id": 33,
+    "titre": "Un outil d'aide à la rédaction de textes normatifs : SOLON-EDILE",
+    "domain": "cadre",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 9: Cadre, droit et éthique"
+  },
+  {
+    "id": 34,
+    "titre": "Offre de formations logiciels libres",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 35,
+    "titre": "Aborder en confiance les logiciels libres dans l'administration",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 36,
+    "titre": "L'accessibilité numérique des sites et applications web : Game of code",
+    "domain": "outils",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 37,
+    "titre": "Python : des fondamentaux aux concepts avancés du langage",
+    "domain": "code",
+    "level": "Débutant",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 5: Automatiser et coder"
+  },
+  {
+    "id": 38,
+    "titre": "Majeure souveraineté numérique & cybersécurité - Session Nationale IHEDN",
+    "domain": "strategie",
+    "level": "Avancé",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 15: Stratégie et transformation numérique"
+  },
+  {
+    "id": 39,
+    "titre": "L'accessibilité numérique pour tous : le déclic",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 40,
+    "titre": "Mobiliser le marché interministériel : Réalisation de services numériques en mode produit agile piloté par l’impact (lot 2)",
+    "domain": "projet",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 41,
+    "titre": "Collection innovation publique : INNOVER",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 42,
+    "titre": "Parcours déploiement de produit ou service numérique - Module 4 : Analysez, ajustez, accélérez : pilotez votre service à pleine puissance !",
+    "domain": "projet",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 43,
+    "titre": "Parcours déploiement de produit ou service numérique - Module 2 : Cibler les bons usagers et construire une stratégie de diffusion redoutable !",
+    "domain": "projet",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 44,
+    "titre": "Parcours déploiement de produit ou service numérique - Module 3 : Trouver les alliés stratégiques pour changer d'échelle",
+    "domain": "projet",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 45,
+    "titre": "Parcours déploiement de produit ou service numérique - Module 1 : Panorama du déploiement d'un service public numérique",
+    "domain": "projet",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 46,
+    "titre": "Collection innovation publique : MESURER",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 47,
+    "titre": "Collection innovation publique : SONDER",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 48,
+    "titre": "Collection innovation publique : PILOTER",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 49,
+    "titre": "Collection innovation publique : INVESTIR",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 50,
+    "titre": "Collection innovation publique : DEPLOYER",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 51,
+    "titre": "Certification Opquast",
+    "domain": "outils",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 52,
+    "titre": "Il était une fois... l'inclusion et l'accessibilité numérique",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 53,
+    "titre": "Il était une fois... le design et la recherche utilisateur",
+    "domain": "conception",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 54,
+    "titre": "Le coup de boost Agile",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 55,
+    "titre": "La MalletteCyber",
+    "domain": "securite",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 56,
+    "titre": "L'outil interministériel de traitement des questions écrites des parlementaires : REPONSES",
+    "domain": "cadre",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 9: Cadre, droit et éthique"
+  },
+  {
+    "id": 57,
+    "titre": "Un outil pour la gestion des amendements parlementaires : SIGNALE",
+    "domain": "cadre",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 9: Cadre, droit et éthique"
+  },
+  {
+    "id": 58,
+    "titre": "Le service public de la diffusion du droit : LEGIFRANCE",
+    "domain": "cadre",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 9: Cadre, droit et éthique"
+  },
+  {
+    "id": 59,
+    "titre": "Jeu Inclusif",
+    "domain": "outils",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 60,
+    "titre": "Construire et communiquer sa vision produit",
+    "domain": "projet",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 61,
+    "titre": "Maîtriser les outils de visioconférence de La Suite numérique : Wébinaire et Webconférence de l'État",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 62,
+    "titre": "L'approche beta.gouv",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 63,
+    "titre": "Analyser une situation dans le cadre d'une mission de conseil en transformation numérique",
+    "domain": "strategie",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 15: Stratégie et transformation numérique"
+  },
+  {
+    "id": 64,
+    "titre": "Rencontres du Numérique Public",
+    "domain": "strategie",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 15: Stratégie et transformation numérique"
+  },
+  {
+    "id": 65,
+    "titre": "Se sensibiliser aux impacts environnementaux du numérique",
+    "domain": "responsable",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 12: Numérique responsable"
+  },
+  {
+    "id": 66,
+    "titre": "Gestion responsable d’un projet numérique",
+    "domain": "responsable",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 12: Numérique responsable"
+  },
+  {
+    "id": 67,
+    "titre": "Cybersécurité des projets numériques",
+    "domain": "securite",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 68,
+    "titre": "Démarches-Simplifiées",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 69,
+    "titre": "Cadrer la recherche utilisateurs",
+    "domain": "conception",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 70,
+    "titre": "S'approprier la charte graphique de la marque de l'Etat",
+    "domain": "redaction",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 4: Rédiger et s'exercer au prompting"
+  },
+  {
+    "id": 71,
+    "titre": "Sécuriser ses projets numériques",
+    "domain": "securite",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 72,
+    "titre": "Numérique éco-responsable",
+    "domain": "responsable",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 12: Numérique responsable"
+  },
+  {
+    "id": 73,
+    "titre": "La stratégie Cloud au centre à l'appui des projets numériques",
+    "domain": "securite",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 74,
+    "titre": "Mettre en place une démarche numérique responsable",
+    "domain": "responsable",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 12: Numérique responsable"
+  },
+  {
+    "id": 75,
+    "titre": "Construire une application avec une approche centrée utilisateur",
+    "domain": "conception",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 76,
+    "titre": "Le mode produit et les startups d'Etat",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 77,
+    "titre": "Accessibilité numérique : bien prendre en compte les personnes en situation de handicap",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 78,
+    "titre": "L'accessibilité numérique dans la pratique",
+    "domain": "outils",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 79,
+    "titre": "Les tests usagers dans la pratique",
+    "domain": "conception",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 80,
+    "titre": "Accessibilité numérique et design",
+    "domain": "conception",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 81,
+    "titre": "Design et accessibilité des services publics numériques",
+    "domain": "conception",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 82,
+    "titre": "Identité numérique",
+    "domain": "securite",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 83,
+    "titre": "Simplifier l'information aux usagers des services publics numériques",
+    "domain": "redaction",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 4: Rédiger et s'exercer au prompting"
+  },
+  {
+    "id": 84,
+    "titre": "Agir pour contribuer à ma sécurité numérique et à celle de mon organisation",
+    "domain": "securite",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 85,
+    "titre": "Bien mener la conception d'un service numérique",
+    "domain": "conception",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 86,
+    "titre": "L’impact environnemental du numérique : comment agir ?",
+    "domain": "responsable",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 12: Numérique responsable"
+  },
+  {
+    "id": 87,
+    "titre": "Cycle supérieur du numérique - CSNum",
+    "domain": "strategie",
+    "level": "Avancé",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 15: Stratégie et transformation numérique"
+  },
+  {
+    "id": 88,
+    "titre": "Acculturation aux nouvelles technologies numériques",
+    "domain": "strategie",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 15: Stratégie et transformation numérique"
+  },
+  {
+    "id": 89,
+    "titre": "Service maximum : mieux faire du design de services publics numériques",
+    "domain": "conception",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 90,
+    "titre": "Améliorer la pertinence de vos services en ligne grâce à la recherche utilisateur",
+    "domain": "conception",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 91,
+    "titre": "Créer un pdf (vraiment) accessible",
+    "domain": "outils",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 92,
+    "titre": "Écoconception des services numériques",
+    "domain": "responsable",
+    "level": "Intermédiaire",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 12: Numérique responsable"
+  },
+  {
+    "id": 93,
+    "titre": "Gestion des achats et fournisseurs dans les projets numériques",
+    "domain": "projet",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 94,
+    "titre": "Numérique et relation à l'usager",
+    "domain": "conception",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 95,
+    "titre": "Renforcer la sécurité des systèmes d'information de mon organisation",
+    "domain": "securite",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 96,
+    "titre": "Formation Alpha : Créer des services publics innovants (présentiel)",
+    "domain": "projet",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 97,
+    "titre": "Ergonomie numérique : concevoir une expérience simple et compréhensible",
+    "domain": "conception",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 98,
+    "titre": "Formation Alpha : Créer des services publics innovants (distanciel)",
+    "domain": "projet",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 14: Projets et méthodes agiles"
+  },
+  {
+    "id": 99,
+    "titre": "L'accessibilité numérique selon votre métier",
+    "domain": "outils",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 100,
+    "titre": "Cycle approfondi du numérique - CaNUM (ENM)",
+    "domain": "strategie",
+    "level": "Avancé",
+    "step": "Étape 3: Appliquer",
+    "bloc": "Bloc 15: Stratégie et transformation numérique"
+  },
+  {
+    "id": 101,
+    "titre": "S'approprier les usages numériques et les produits collaboratifs de la Suite Numérique",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 102,
+    "titre": "Les outils numériques interministériels",
+    "domain": "outils",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 103,
+    "titre": "Connaître et mettre en place le design centré utilisateurs (Design UX) des services en ligne",
+    "domain": "conception",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 13: Concevoir des services numériques"
+  },
+  {
+    "id": 104,
+    "titre": "Vérifier l'accessibilité",
+    "domain": "outils",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 10: Outils, logiciels libres et accessibilité"
+  },
+  {
+    "id": 105,
+    "titre": "Le numérique au service de la transformation des politiques publiques",
+    "domain": "strategie",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 15: Stratégie et transformation numérique"
+  },
+  {
+    "id": 106,
+    "titre": "Travailler en équipe et mobiliser l'intelligence collective",
+    "domain": "animation",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 8: Applications métier spécialisées"
+  },
+  {
+    "id": 107,
+    "titre": "Groupes interministériels de co-développement",
+    "domain": "animation",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 8: Applications métier spécialisées"
+  },
+  {
+    "id": 108,
+    "titre": "Protection de la vie privée dans le monde numérique",
+    "domain": "securite",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 109,
+    "titre": "La doctrine Cloud au centre de l’Etat",
+    "domain": "securite",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 11: Sécurité et infrastructures"
+  },
+  {
+    "id": 110,
+    "titre": "Impacts environnementaux du numérique",
+    "domain": "responsable",
+    "level": "Débutant",
+    "step": "Étape 1: Comprendre",
+    "bloc": "Bloc 12: Numérique responsable"
+  },
+  {
+    "id": 111,
+    "titre": "Appliquez les principes du Green IT dans votre entreprise",
+    "domain": "responsable",
+    "level": "Intermédiaire",
+    "step": "Étape 2: Manipuler",
+    "bloc": "Bloc 12: Numérique responsable"
+  }
+]

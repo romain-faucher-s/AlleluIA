@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formation Cadre — Recommandation rapide | DNUM</title>
+    <style>
+        :root {
+            --pri: #4f46e5;
+            --pri2: #6366f1;
+            --card: #1e293b;
+            --border: #334155;
+            --txt: #f8fafc;
+            --muted: #94a3b8;
+            --ok: #4ade80;
+            --warn: #facc15;
+            --err: #f87171;
+            --ia: #a5b4fc;
+            --web: #38bdf8;
+            --gold: #f59e0b;
+            --accent: #a97820;
+            --surface-alt: #0f172a;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #020617;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            color: var(--txt);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        #app {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px 14px;
+        }
+
+        .flagbar {
+            height: 4px;
+            width: 100%;
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        .flagbar span:nth-child(1) { background: #1e3a5f; flex: 1; }
+        .flagbar span:nth-child(2) { background: transparent; flex: 1; }
+        .flagbar span:nth-child(3) { background: #a23b2e; flex: 1; }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        header h1 .gradient {
+            background: linear-gradient(to right, #6366f1, #a855f7, #38bdf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        header .subtitle {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        /* NAVIGATION TABS */
+        .nav-tabs {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 24px;
+            background: var(--surface-alt);
+            border-radius: 12px;
+            padding: 5px;
+            border: 1px solid var(--border);
+            flex-wrap: wrap;
+        }
+
+        .nav-tab-btn {
+            flex: 1;
+            min-width: 140px;
+            padding: 10px 14px;
+            border: none;
+            border-radius: 9px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+            background: transparent;
+            color: var(--muted);
+        }
+
+        .nav-tab-btn.active {
+            background: var(--pri);
+            color: #fff;
+            box-shadow: 0 2px 10px rgba(79, 70, 229, 0.4);
+        }
+
+        .nav-tab-btn:hover:not(.active) {
+            background: var(--card);
+            color: var(--txt);
+        }
+
+        .tab-pane {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .tab-pane.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* RUBRIQUES GRID */
+        .rubriques-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .rubrique-card {
+            background: linear-gradient(145deg, var(--surface-alt), var(--card));
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .rubrique-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--pri), #a855f7);
+            opacity: 0;
+            transition: 0.2s;
+        }
+
+        .rubrique-card:hover {
+            border-color: var(--pri);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 24px rgba(79, 70, 229, 0.2);
+        }
+
+        .rubrique-card:hover::before {
+            opacity: 1;
+        }
+
+        .rubrique-icon {
+            font-size: 2.4rem;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .rubrique-title {
+            font-size: 1rem;
+            font-weight: 800;
+            color: var(--txt);
+            margin-bottom: 6px;
+        }
+
+        .rubrique-desc {
+            font-size: 0.8rem;
+            color: var(--muted);
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .rubrique-count {
+            font-size: 0.75rem;
+            color: var(--gold);
+            background: #1c1508;
+            border: 1px solid #92400e;
+            padding: 3px 10px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        /* DETAIL SECTION */
+        .detail-section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .detail-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .detail-icon {
+            font-size: 3rem;
+        }
+
+        .detail-info h2 {
+            font-size: 1.6rem;
+            margin-bottom: 6px;
+        }
+
+        .detail-info p {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--ia);
+            cursor: pointer;
+            background: transparent;
+            border: none;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+            transition: 0.2s;
+        }
+
+        .back-btn:hover {
+            color: var(--txt);
+        }
+
+        /* SOUS-THÈMES GRID */
+        .subthemes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .subtheme-card {
+            background: var(--surface-alt);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 10px;
+            padding: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .subtheme-card:hover {
+            border-color: var(--pri);
+            background: rgba(79, 70, 229, 0.1);
+            transform: translateX(4px);
+        }
+
+        .subtheme-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--txt);
+            margin-bottom: 8px;
+        }
+
+        .subtheme-formations-count {
+            font-size: 0.75rem;
+            color: var(--muted);
+        }
+
+        /* FORMATIONS GRID */
+        .formations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .formation-card {
+            background: var(--surface-alt);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 18px;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .formation-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--ok), var(--warn), var(--err));
+            opacity: 0.6;
+        }
+
+        .formation-card:hover {
+            border-color: var(--pri);
+            background: rgba(79, 70, 229, 0.05);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 16px rgba(79, 70, 229, 0.2);
+        }
+
+        .formation-header {
+            margin-bottom: 12px;
+        }
+
+        .formation-title {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--txt);
+            margin-bottom: 6px;
+            line-height: 1.4;
+        }
+
+        .formation-provider {
+            font-size: 0.75rem;
+            color: var(--muted);
+        }
+
+        .formation-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(79, 70, 229, 0.2);
+        }
+
+        .formation-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.7rem;
+            padding: 3px 8px;
+            border-radius: 8px;
+            background: #1a1f35;
+            color: var(--muted);
+        }
+
+        .formation-badge.pertinence {
+            background: #1c1508;
+            color: var(--gold);
+        }
+
+        .formation-badge.niveau {
+            background: #0c2240;
+            color: var(--web);
+        }
+
+        .formation-badge.modalite {
+            background: #1e1b4b;
+            color: var(--ia);
+        }
+
+        .formation-description {
+            font-size: 0.8rem;
+            color: #cbd5e1;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .formation-actions {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--pri), #7c3aed);
+            color: #fff;
+            flex: 1;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, var(--pri2), #8b5cf6);
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--muted);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--pri);
+            color: var(--txt);
+        }
+
+        /* SEARCH */
+        .search-bar {
+            background: var(--surface-alt);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 12px 16px;
+            color: var(--txt);
+            font-size: 0.9rem;
+            width: 100%;
+            margin-bottom: 20px;
+            transition: 0.2s;
+        }
+
+        .search-bar:focus {
+            outline: none;
+            border-color: var(--pri);
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+        }
+
+        /* FILTERS */
+        .filters-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .filter-select {
+            background: var(--surface-alt);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 8px 12px;
+            color: var(--txt);
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .filter-select:hover {
+            border-color: var(--pri);
+        }
+
+        .filter-select:focus {
+            outline: none;
+            border-color: var(--pri);
+        }
+
+        /* EMPTY STATE */
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--muted);
+        }
+
+        .empty-state-icon {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .rubriques-grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            }
+
+            .subthemes-grid {
+                grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            }
+
+            .formations-grid {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 1.4rem;
+            }
+
+            .detail-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        /* LOADING */
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--muted);
+        }
+
+        .spinner {
+            border: 2px solid var(--border);
+            border-top: 2px solid var(--pri);
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 16px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="flagbar">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div id="app">
+        <header>
+            <h1>📚 <span class="gradient">Formation Cadre</span></h1>
+            <p class="subtitle">Recommandation rapide de formations pour vos agents — Par thématique INSPIRE</p>
+        </header>
+
+        <div class="nav-tabs">
+            <button class="nav-tab-btn active" onclick="showTab('rubriques')">🏛️ Rubriques</button>
+            <button class="nav-tab-btn" onclick="showTab('recherche')">🔍 Recherche</button>
+        </div>
+
+        <!-- TAB 1: RUBRIQUES -->
+        <div id="tab-rubriques" class="tab-pane active">
+            <div class="rubriques-grid" id="rubriques-container"></div>
+            <div id="detail-container" style="display: none;">
+                <button class="back-btn" onclick="backToRubriques()">← Retour aux rubriques</button>
+                <div class="detail-section" id="detail-content"></div>
+            </div>
+        </div>
+
+        <!-- TAB 2: RECHERCHE -->
+        <div id="tab-recherche" class="tab-pane">
+            <input type="text" class="search-bar" id="search-input" placeholder="Rechercher une formation (ex: Python, ChatGPT, données)..." onkeyup="filterFormations()">
+            <div class="filters-row">
+                <select class="filter-select" id="filter-domain" onchange="filterFormations()">
+                    <option value="">Tous les domaines</option>
+                    <option value="general">Culture générale IA</option>
+                    <option value="sig">SIG / Géomatique</option>
+                    <option value="data">Données et indicateurs</option>
+                    <option value="code">Code et automatisation</option>
+                </select>
+                <select class="filter-select" id="filter-niveau" onchange="filterFormations()">
+                    <option value="">Tous niveaux</option>
+                    <option value="Débutant">Débutant</option>
+                    <option value="Intermédiaire">Intermédiaire</option>
+                    <option value="Avancé">Avancé</option>
+                </select>
+                <select class="filter-select" id="filter-source" onchange="filterFormations()">
+                    <option value="">Toutes sources</option>
+                    <option value="campus">Campus du numérique</option>
+                    <option value="fun-mooc">FUN-MOOC</option>
+                    <option value="bpifrance">Bpifrance</option>
+                </select>
+            </div>
+            <div class="formations-grid" id="search-formations-container"></div>
+        </div>
+    </div>
+
+    <!-- Charger les données -->
+    <script src="base/formations.js"></script>
+    <script src="rubriques_mapping_inline.js"></script>
+
+    <script>
+        // Définition des rubriques INSPIRE + IA
+        const RUBRIQUES_INSPIRE = [
+            {id: 1, name: "Intelligence Artificielle", icon: "🤖", desc: "IA générative et apprentissage automatique", subthemes: ["IA générative", "ChatGPT et LLM", "Apprentissage automatique", "Vision par ordinateur", "Traitement du langage naturel"]},
+            {id: 2, name: "Agriculture", icon: "🌾", desc: "Données agricoles et exploitation des terres", subthemes: ["Cultures et productions", "Sols et fertilité", "Exploitations agricoles", "Rendements", "Méthodes de culture"]},
+            {id: 3, name: "Air et climat", icon: "☀️", desc: "Qualité de l'air et données climatiques", subthemes: ["Pollution atmosphérique", "Météorologie", "Changements climatiques", "Indice de qualité de l'air", "Prévisions climatiques"]},
+            {id: 4, name: "Aménagement et urbanisme", icon: "🏙️", desc: "Planification urbaine et occupation des terres", subthemes: ["Zones urbaines", "Plans d'urbanisme", "Transports urbains", "Espaces verts", "Développement urbain"]},
+            {id: 5, name: "Biodiversité et nature", icon: "🦋", desc: "Flore, faune et habitats naturels", subthemes: ["Espèces protégées", "Habitats naturels", "Aires protégées", "Inventaires faunistiques", "Corridors écologiques"]},
+            {id: 6, name: "Cadastre et propriété", icon: "📐", desc: "Parcelles cadastrales et droits fonciers", subthemes: ["Parcelles cadastrales", "Propriétés", "Adresses postales", "Limites foncières", "Références cadastrales"]},
+            {id: 7, name: "Côtes et mers", icon: "🌊", desc: "Données littorales et marines", subthemes: ["Zones côtières", "Ressources marines", "Navigation maritime", "Ligne de côte", "Zones marines protégées"]},
+            {id: 8, name: "Eau douce", icon: "💧", desc: "Hydrographie et ressources en eau", subthemes: ["Fleuves et rivières", "Lacs et étendues", "Aquifères", "Bassins versants", "Débits hydrologiques"]},
+            {id: 9, name: "Énergie", icon: "⚡", desc: "Ressources énergétiques et installations", subthemes: ["Centrales de production", "Réseaux de transport", "Sources renouvelables", "Efficacité énergétique", "Consommation d'énergie"]},
+            {id: 10, name: "Géologie et minéraux", icon: "🪨", desc: "Formations géologiques et ressources minérales", subthemes: ["Formations géologiques", "Gisements minéraux", "Carrières", "Stratigraphie", "Ressources du sous-sol"]},
+            {id: 11, name: "Hygiène et santé", icon: "🏥", desc: "Données sanitaires et épidémiologiques", subthemes: ["Équipements sanitaires", "Données épidémiologiques", "Qualité de l'eau", "Maladies", "Santé publique"]},
+            {id: 12, name: "Imagerie et cartographie", icon: "📸", desc: "Orthophotographies et images géoréférencées", subthemes: ["Orthophotographies", "Images satellites", "Couches de fond", "Images aériennes", "Données raster"]},
+            {id: 13, name: "Infrastructure et services", icon: "🔧", desc: "Réseaux et services publics", subthemes: ["Électricité", "Télécommunications", "Distribution d'eau", "Assainissement", "Réseaux routiers"]},
+            {id: 14, name: "Limite administrative", icon: "🏛️", desc: "Frontières et divisions administratives", subthemes: ["Frontières nationales", "Régions", "Communes", "Départements", "Intercommunalités"]},
+            {id: 15, name: "Outils de base", icon: "📍", desc: "Systèmes de référence et grilles", subthemes: ["Systèmes de coordonnées", "Grilles régulières", "Projections", "Références géographiques", "Systèmes géodésiques"]},
+            {id: 16, name: "Relief et topographie", icon: "⛰️", desc: "Altitudes et modèles numériques de terrain", subthemes: ["MNT/DEM", "Hypsographie", "Pentes et aspects", "Altitudes", "Bathymétrie"]},
+            {id: 17, name: "Ressources naturelles", icon: "🌱", desc: "Gestion des ressources et environnement", subthemes: ["Forêts", "Sols", "Zones humides", "Prairies", "Couverture végétale"]},
+            {id: 18, name: "Risques naturels", icon: "⚠️", desc: "Aléas et zones de danger", subthemes: ["Zones d'inondation", "Zones sismiques", "Glissements de terrain", "Avalanches", "Feux de forêt"]},
+            {id: 19, name: "Société et gouvernance", icon: "👥", desc: "Données socio-économiques", subthemes: ["Population", "Emploi", "Éducation", "Revenus", "Indicateurs sociaux"]},
+            {id: 20, name: "Transports et mobilité", icon: "🚗", desc: "Réseaux de transport et infrastructures", subthemes: ["Réseaux routiers", "Chemins de fer", "Transports publics", "Pistes cyclables", "Stationnement"]}
+        ];
+
+        let selectedRubrique = null;
+        let allFormations = [];
+
+        // Initialiser au chargement
+        document.addEventListener('DOMContentLoaded', function() {
+            initFormations();
+            renderRubriques();
+        });
+
+        function initFormations() {
+            if (typeof FORMATIONS_23_CAMPUS !== 'undefined') {
+                allFormations = FORMATIONS_23_CAMPUS;
+            }
+        }
+
+        function showTab(tabName) {
+            document.querySelectorAll('.tab-pane').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.nav-tab-btn').forEach(el => el.classList.remove('active'));
+            document.getElementById('tab-' + tabName).classList.add('active');
+            event.target.classList.add('active');
+
+            if (tabName === 'recherche') {
+                displayAllFormations();
+            }
+        }
+
+        function renderRubriques(rubriques = RUBRIQUES_INSPIRE) {
+            const container = document.getElementById('rubriques-container');
+            if (!container) return;
+
+            container.innerHTML = rubriques.map(rubrique => {
+                const formationCount = getFormationsForRubrique(rubrique.id).length;
+                return `
+                    <div class="rubrique-card" onclick="selectRubrique(${rubrique.id})">
+                        <div class="rubrique-icon">${rubrique.icon}</div>
+                        <div class="rubrique-title">${rubrique.name}</div>
+                        <div class="rubrique-desc">${rubrique.desc}</div>
+                        <div class="rubrique-count">${formationCount} formations</div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function selectRubrique(rubriqueId) {
+            selectedRubrique = RUBRIQUES_INSPIRE.find(r => r.id === rubriqueId);
+            if (!selectedRubrique) return;
+
+            document.getElementById('rubriques-container').style.display = 'none';
+            document.getElementById('detail-container').style.display = 'block';
+
+            renderRubriqueDetail();
+        }
+
+        function renderRubriqueDetail() {
+            const html = `
+                <div class="detail-header">
+                    <div class="detail-icon">${selectedRubrique.icon}</div>
+                    <div class="detail-info">
+                        <h2>${selectedRubrique.name}</h2>
+                        <p>${selectedRubrique.desc}</p>
+                    </div>
+                </div>
+
+                <h3 style="margin-top: 24px; margin-bottom: 16px; color: var(--txt);">Sous-thèmes</h3>
+                <div class="subthemes-grid">
+                    ${selectedRubrique.subthemes.map((sub, idx) => {
+                        const formations = getFormationsForSubtheme(selectedRubrique.id, sub);
+                        return `
+                            <div class="subtheme-card" onclick="showFormationsForSubtheme(${selectedRubrique.id}, '${sub.replace(/'/g, "\\'")}')">
+                                <div class="subtheme-title">${sub}</div>
+                                <div class="subtheme-formations-count">📚 ${formations.length} formations</div>
+                            </div>
+                        `;
+                    }).join('')}
+                </div>
+
+                <div id="subtheme-formations"></div>
+            `;
+
+            document.getElementById('detail-content').innerHTML = html;
+        }
+
+        function getFormationsForRubrique(rubriqueId) {
+            if (typeof RUBRIQUES_FORMATIONS_DATA === 'undefined') return [];
+
+            const formations = [];
+            RUBRIQUES_FORMATIONS_DATA.rubriques_formations.forEach(item => {
+                const isAssigned = item.rubriques_assignees.some(r => r.rubrique_id === rubriqueId);
+                if (isAssigned) {
+                    const formation = allFormations.find(f => f.id === item.formation_id);
+                    if (formation) {
+                        const rubriqueInfo = item.rubriques_assignees.find(r => r.rubrique_id === rubriqueId);
+                        formations.push({...formation, pertinence: rubriqueInfo.pertinence});
+                    }
+                }
+            });
+            return formations.sort((a, b) => b.pertinence - a.pertinence).slice(0, 20);
+        }
+
+        function getFormationsForSubtheme(rubriqueId, subtheme) {
+            return getFormationsForRubrique(rubriqueId);
+        }
+
+        function showFormationsForSubtheme(rubriqueId, subtheme) {
+            const formations = getFormationsForSubtheme(rubriqueId, subtheme);
+            const container = document.getElementById('subtheme-formations');
+
+            const html = `
+                <h3 style="margin-top: 24px; margin-bottom: 16px; color: var(--txt);">Formations pour "${subtheme}"</h3>
+                <div class="formations-grid">
+                    ${formations.map(f => renderFormationCard(f)).join('')}
+                </div>
+            `;
+
+            container.innerHTML = html;
+        }
+
+        function renderFormationCard(formation) {
+            return `
+                <div class="formation-card">
+                    <div class="formation-header">
+                        <div class="formation-title">${formation.title}</div>
+                        <div class="formation-provider">${formation.provider}</div>
+                    </div>
+
+                    <div class="formation-meta">
+                        ${formation.pertinence ? `<div class="formation-badge pertinence">⭐ Pertinence: ${formation.pertinence}/10</div>` : ''}
+                        ${formation.niveau ? `<div class="formation-badge niveau">📊 ${formation.niveau}</div>` : ''}
+                        ${formation.modalite ? `<div class="formation-badge modalite">🎓 ${formation.modalite}</div>` : ''}
+                    </div>
+
+                    ${formation.description ? `<div class="formation-description">${formation.description}</div>` : ''}
+
+                    <div class="formation-actions">
+                        ${formation.url ? `<a href="${formation.url}" target="_blank" class="btn btn-primary">Voir la formation →</a>` : ''}
+                    </div>
+                </div>
+            `;
+        }
+
+        function backToRubriques() {
+            selectedRubrique = null;
+            document.getElementById('detail-container').style.display = 'none';
+            document.getElementById('rubriques-container').style.display = 'grid';
+        }
+
+        function displayAllFormations() {
+            const container = document.getElementById('search-formations-container');
+            const formations = allFormations.slice(0, 50);
+
+            container.innerHTML = formations.map(f => renderFormationCard(f)).join('');
+        }
+
+        function filterFormations() {
+            const keyword = document.getElementById('search-input').value.toLowerCase();
+            const domain = document.getElementById('filter-domain').value;
+            const niveau = document.getElementById('filter-niveau').value;
+            const source = document.getElementById('filter-source').value;
+
+            const filtered = allFormations.filter(f => {
+                const matchKeyword = !keyword || f.title.toLowerCase().includes(keyword) || (f.description && f.description.toLowerCase().includes(keyword));
+                const matchDomain = !domain || f.domaine === domain;
+                const matchNiveau = !niveau || f.niveau === niveau;
+                const matchSource = !source || f.source === source;
+
+                return matchKeyword && matchDomain && matchNiveau && matchSource;
+            });
+
+            const container = document.getElementById('search-formations-container');
+            if (filtered.length === 0) {
+                container.innerHTML = '<div class="empty-state"><div class="empty-state-icon">📭</div><p>Aucune formation trouvée</p></div>';
+            } else {
+                container.innerHTML = filtered.map(f => renderFormationCard(f)).join('');
+            }
+        }
+    </script>
+</body>
+</html>

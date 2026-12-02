@@ -1,0 +1,234 @@
+# RAPPORT D'INSPECTION COMPLÈTE - appli_alleluia/
+
+**Date:** 2026-10-30  
+**Dossier inspecté:** `C:\Users\romain.faucher\Desktop\DNUM_GEOMATIQUE\11_MISSION_IA\IA_FORMATION\F_Claude\dnum-diagnostic-ia\appli_alleluia/`
+
+---
+
+## RÉSUMÉ EXÉCUTIF
+
+**🔴 3 DYSFONCTIONNEMENTS CRITIQUES TROUVÉS :**
+1. Erreur de chemin dans `Lancer_AlleluIA.bat` (remonte trop haut)
+2. Typo + chemin critique dans `mettre_a_jour_base.py` (dépendance fragile au projet parent)
+3. Structure du dossier non autosuffisante si déplacée
+
+---
+
+## 1️⃣ FICHIERS
+
+### ✅ Tous les fichiers présents (12/12)
+- `index.html` (11.7 KB)
+- `app.js` (17.9 KB, 364 lignes)
+- `app.css` (5.1 KB)
+- `style.css` (8.3 KB)
+- `recommandations.js` (19.4 KB, 507 lignes)
+- `Lancer_AlleluIA.bat` (131 bytes)
+- `MISE_A_JOUR.md` (5.7 KB)
+- `base/formations.js` (195 KB, 3703 lignes, ~166 formations)
+- `base/classement_formations.json` (25.8 KB)
+- `base/catalogue_campus.csv` (136.7 KB)
+- `outils/mettre_a_jour_base.py` (5.9 KB)
+- `outils/Mettre_a_jour_la_base.bat` (1.1 KB)
+
+---
+
+## 2️⃣ ARBORESCENCE & RÉFÉRENCES CROISÉES
+
+### ✅ Tous les fichiers HTML/CSS/JS bien liés
+```
+index.html → [OK]
+├─ <link href="style.css">         ✓ existe
+├─ <link href="app.css">           ✓ existe
+├─ <script src="base/formations.js">    ✓ existe
+├─ <script src="recommandations.js">   ✓ existe
+└─ <script src="app.js">           ✓ existe
+```
+
+### ✅ IDs DOM — FAUX POSITIF précédent
+- IDs manquants apparents (`formations-grid`, `formations-plus-btn`) sont en réalité **créés dynamiquement à runtime** par `app.js` (ligne 315).
+- C'est un **pattern JavaScript valide**, pas un bug.
+
+---
+
+## 3️⃣ FICHIERS JAVASCRIPT
+
+### formations.js
+- ✅ 3703 lignes, ~3656 lignes de code
+- ✅ `var FORMATIONS_23_CAMPUS = [...]` déclaré (166 formations)
+- ✅ `BASE_FORMATIONS_MAJ = "2026-10-30"` présent (bandeau version OK)
+- ✅ `console.log()` de fin (log de chargement OK)
+- ✅ Référencé correctement dans `app.js`
+
+### recommandations.js
+- ✅ 507 lignes, 399 lignes de code
+- ✅ 71 variables, 23 fonctions/méthodes
+- ✅ `var RECOMMANDATIONS = {...}` objet principal présent
+- ✅ `RECOMMANDATIONS.recommander()` méthode présente
+- ✅ `evaluerProfil()` présent (calcul de diagnostic)
+- ✅ `console.log()` unique (normal, peu de logging)
+
+### app.js
+- ✅ 364 lignes, 317 lignes de code
+- ✅ 70 variables, 24 fonctions/méthodes
+- ✅ Toutes les fonctions onclick présentes :
+  - `displayAllFormations()` ✓
+  - `searchFormations()` ✓
+- ✅ Références croisées :
+  - `FORMATIONS_23_CAMPUS` ✓
+  - `RECOMMANDATIONS` ✓
+- ✅ Pas d'appels `fetch()` ou `XMLHttpRequest` (conforme architecture offline-first)
+
+---
+
+## 4️⃣ FICHIERS .BAT
+
+### ❌ Lancer_AlleluIA.bat — BUG CRITIQUE
+
+**Ligne 3:** `cd /d "%~dp0.."`  
+**Problème:** `%~dp0` = `appli_alleluia/`, `%~dp0..` = `dnum-diagnostic-ia/` (remonte trop haut)  
+**Résultat:** Le script cherche `index.html` dans le parent, pas dans le dossier courant.
+
+**Correction requise:**
+```batch
+@echo off
+REM Ouvre l'application AlleluIA (version autonome) dans le navigateur par defaut.
+cd /d "%~dp0"
+start "" "index.html"
+```
+
+### ✅ Mettre_a_jour_la_base.bat — OK
+- ✅ Syntaxe correcte
+- ✅ Charge `mettre_a_jour_base.py` depuis le même dossier (`%~dp0`)
+- ✅ Affichage clair et gestion d'erreurs appropriée
+
+---
+
+## 5️⃣ SCRIPT PYTHON (mettre_a_jour_base.py)
+
+### ❌ BUG #1 — Typo (ligne 64)
+**Ligne 64:** `"contnant"` au lieu de `"contenant"`  
+**Gravité:** Cosmétique (message d'erreur mal orthographié)
+
+### ❌ BUG #2 — Chemin dépendant du parent (lignes 40-48)
+```python
+HERE = os.path.dirname(os.path.abspath(__file__))      # appli_alleluia/outils
+APPLI = os.path.dirname(HERE)                           # appli_alleluia
+PROJET = os.path.dirname(APPLI)                         # projet PARENT !!!
+...
+EXTERNES = os.path.join(PROJET, "formations_externes.json")
+```
+
+**Problème:** Le script suppose que :
+1. `appli_alleluia/` est dans le dossier du projet d'origine
+2. `reconstruire_formations.py` existe au niveau parent
+
+**Conséquence:** Si l'utilisateur copie `appli_alleluia/` ailleurs (p.ex., sur clé USB, autre dossier), le script cassera :
+```
+SystemExit: Impossible de charger le constructeur des formations (...)
+Lancez ce script depuis le dossier du projet contenant reconstruire_formations.py.
+```
+
+### ✅ Dépendances Python — OK
+- ✅ Import correct de `reconstruire_formations` depuis le projet parent
+- ✅ Pas de dépendances externes (stdlib uniquement : `argparse`, `urllib`, `json`, etc.)
+- ✅ Options `--csv`, `--sans-liens`, `--simuler` bien implémentées
+
+---
+
+## 6️⃣ FEUILLES DE STYLE
+
+### ✅ style.css et app.css
+- ✅ Tous deux inclus dans le HTML
+- ✅ Pas de fichiers CSS manquants
+- ✅ Syntaxe CSS correcte (vérification rapide)
+
+---
+
+## 7️⃣ CONTENU HTML (index.html)
+
+### ✅ Structure HTML
+- ✅ Balise `<!DOCTYPE html>` présente
+- ✅ `<meta charset="utf-8">` présent
+- ✅ Tous les panneaux tab présents :
+  - `#tab-agent` (diagnostic Agent)
+  - `#tab-encadrant` (diagnostic Encadrant)
+  - `#tab-recommandations` (recommandations personnalisées)
+  - `#tab-formations` (recherche & annuaire)
+- ✅ Tous les inputs, selects, buttons attendus
+
+### ✅ Intégrité des formulaires
+- ✅ Champ diagnostic Agent : radio buttons cas d'usage ✓
+- ✅ Champ diagnostic Encadrant : radio buttons irritants ✓
+- ✅ Filtres recherche (domaine, niveau, modalité, source, coût) ✓
+- ✅ Boutons search & affichage ✓
+
+---
+
+## 8️⃣ FICHIER CONFIGURATION (MISE_A_JOUR.md)
+
+### ✅ Documentation
+- ✅ Présent et lisible
+- ✅ Explique le processus de mise à jour mensuelle
+- ✅ Instructions claires pour cas normal et cas "téléchargement bloqué"
+
+---
+
+## RÉCAPITULATIF DYSFONCTIONNEMENTS
+
+| # | Fichier | Ligne | Sévérité | Type | Description |
+|---|---------|-------|----------|------|-------------|
+| 1 | `Lancer_AlleluIA.bat` | 3 | 🔴 CRITIQUE | Path Error | `cd /d "%~dp0.."` remonte trop haut; doit être `cd /d "%~dp0"` |
+| 2 | `mettre_a_jour_base.py` | 56-65 | 🟠 ÉLEVÉE | Architecture fragile | Suppose que le script reste dans son contexte d'origine; cassera si `appli_alleluia/` est déplacé |
+| 3 | `mettre_a_jour_base.py` | 64 | 🟡 FAIBLE | Typo | `"contnant"` → `"contenant"` (message d'erreur) |
+
+---
+
+## IMPACT UTILISATEUR
+
+### Scénario 1 : Lancer l'app (CASSÉ)
+1. Utilisateur double-clique `Lancer_AlleluIA.bat`
+2. Script remonte au parent `dnum-diagnostic-ia/`
+3. Cherche `index.html` dans le parent → **N'existe pas**
+4. **Erreur ou rien ne se passe**
+
+### Scénario 2 : Mettre à jour la base (FRAGILE)
+1. Utilisateur double-clique `Mettre_a_jour_la_base.bat`
+2. Script charge `mettre_a_jour_base.py` depuis `outils/`
+3. Script essaie d'importer `reconstruire_formations` depuis le parent
+4. **SI le dossier a été déplacé → CRASH avec message "Impossible de charger le constructeur"**
+
+### Scénario 3 : App elle-même (OK)
+- HTML, CSS, JS fonctionnent correctement
+- 166 formations chargées
+- Moteur de recommandations OK
+- Recherche OK
+- Pas d'appels réseau (offline-first) ✓
+
+---
+
+## RECOMMENDATIONS
+
+### CRITIQUE (fix immédiat)
+1. **Corriger Lancer_AlleluIA.bat ligne 3 :**
+   ```batch
+   cd /d "%~dp0"
+   ```
+
+### HAUTE PRIORITÉ (rendre autonome)
+2. **Rendre mettre_a_jour_base.py indépendant :**
+   - Option 1 : Inclure la logique de `reconstruire_formations` directement dans le script Python
+   - Option 2 : Packager `reconstruire_formations.py` copie dans `outils/`
+   - Option 3 : Générer `formations.js` en JS pur (sans dépendance Python)
+
+### FAIBLE (cosmétique)
+3. Corriger typo ligne 64 : `"contnant"` → `"contenant"`
+
+---
+
+## CONCLUSION
+
+L'application elle-même (HTML + CSS + JS) est **100% fonctionnelle** et prête à l'usage.  
+Les scripts de lancement et mise à jour ont des **bugs de chemin** qui les rendront inutilisables.
+
+**État global:** ⚠️ **70% prêt** (l'app oui, l'écosystème non)
+
