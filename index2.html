@@ -73,7 +73,7 @@
       <div class="field-row">
         <div class="field">
           <label class="field-label" for="agent-nom">Nom / initiales</label>
-          <input type="text" id="agent-nom" placeholder="ex. R. Faucher">
+          <input type="text" id="agent-nom" placeholder="ex. J. Dupont">
         </div>
         <div class="field">
           <label class="field-label" for="agent-service">Service</label>
@@ -216,8 +216,7 @@
   AlléluIA — version autonome. Vos réponses restent dans votre navigateur et ne sont transmises à aucun serveur.
 </footer>
 
-<!-- Base de formations depuis BDD (fichiers externes, mis à jour mensuellement) -->
-<!-- Charger depuis ../bdd/formations_by_category.json au lieu de base/formations.js -->
+<!-- Chargement des formations -->
 <script>
   // Charger les formations depuis la BDD (formations_by_category.json)
   fetch("../bdd/formations_by_category.json")
@@ -258,11 +257,11 @@
         }
       });
       
-      // Exporter comme FORMATIONS_23_CAMPUS
+      // Importer comme FORMATIONS_23_CAMPUS
       window.FORMATIONS_23_CAMPUS = formations;
-      console.log("✅ " + formations.length + " formations chargées depuis la BDD Ascent Formation");
+      console.log("✅ " + formations.length + " formations chargées");
       
-      // Ajouter Ascent Formation aux portails (après que app.js soit chargé)
+      // Ajouter au portail
       setTimeout(function() {
         if (typeof window.PORTAILS !== "undefined" && !window.PORTAILS.find(function(p) { return p.nom === "Ascent Formation"; })) {
           window.PORTAILS.push({
@@ -271,7 +270,7 @@
             categorie: "IT/Tech",
             icon: "🚀"
           });
-          // Rafraîchir l'affichage si on est sur l'onglet Recherche
+          // Rafraîchir les portails
           if (document.getElementById("portails-container") && !document.getElementById("portails-container").innerHTML) {
             renderPortails();
           }
@@ -279,9 +278,8 @@
       }, 100);
     })
     .catch(error => {
-      console.error("❌ Erreur chargement BDD:", error);
-      console.warn("Fallback: chargement depuis base/formations.js");
-      // Fallback vers l'ancienne base
+      console.error("Erreur chargement:", error);
+      // Fallback
       var script = document.createElement("script");
       script.src = "base/formations.js";
       document.head.appendChild(script);
@@ -289,11 +287,9 @@
 </script>
 <script src="recommandations.js"></script>
 <script>
-  // Patch pour app.js : ajouter Ascent Formation à la liste des portails
-  var originalAppScript = document.createElement("script");
-  originalAppScript.src = "app.js";
-  originalAppScript.onload = function() {
-    // Une fois app.js chargé, ajouter Ascent Formation aux portails s'il n'y est pas
+  var scripts = document.createElement("script");
+  scripts.src = "app.js";
+  scripts.onload = function() {
     setTimeout(function() {
       if (typeof window.PORTAILS !== "undefined" && !window.PORTAILS.find(function(p) { return p.nom === "Ascent Formation"; })) {
         window.PORTAILS.push({
@@ -302,14 +298,13 @@
           categorie: "IT/Tech",
           icon: "🚀"
         });
-        // Rafraîchir le rendu si la fonction existe
         if (typeof renderPortails === "function") {
           renderPortails();
         }
       }
     }, 50);
   };
-  document.head.appendChild(originalAppScript);
+  document.head.appendChild(scripts);
 </script>
 </body>
 </html>
